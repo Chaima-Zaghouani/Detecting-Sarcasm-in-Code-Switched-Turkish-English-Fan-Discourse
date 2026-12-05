@@ -1,0 +1,23 @@
+{
+    "competition_runs": 6,
+    "baselines_evaluated": 1,
+    "test_samples": 160,
+    "public_samples": 80,
+    "private_samples": 80,
+    "primary_metric": "macro_f1",
+    "best_reproduced_competition_model": {
+        "participant": "Jayden Farrell",
+        "run": "Run 1",
+        "model_id": "jayden_run1",
+        "approach": "Reply word/char TF-IDF + LR",
+        "full_macro_f1": 0.4447666390499862,
+        "accuracy": 0.8625
+    },
+    "majority_baseline_macro_f1": 0.3013698630136986,
+    "common_mistakes": 22,
+    "all_models_wrong": 15,
+    "all_models_correct": 96,
+    "common_mistake_threshold": 4,
+    "prediction_source": "Reproduced competition implementations",
+    "evaluation_status": "Competition runs evaluated; Phase 2a ML and LLM baselines pending"
+}

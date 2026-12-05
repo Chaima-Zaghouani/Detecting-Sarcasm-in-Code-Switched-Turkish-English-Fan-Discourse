@@ -2,6 +2,18 @@
 
 ARI 510 project on sarcasm detection in Turkish–English code-switched online discourse, with an initial focus on fan discussions.
 
+## SarcasmLens — Final application
+
+SarcasmLens predicts non-sarcastic, ambiguous or sarcastic replies using an optional parent comment. The selected model is Hybrid Logistic Regression (V2), with 52.27% retrospective test Macro-F1, 81.25% accuracy, 3.64 ms controlled local CPU latency and a 2.34 MiB artifact. The model does not require a GPU or paid inference API. It is a research prototype, not a reliable moderation system.
+
+**Public application:** Pending deployment and verification.
+
+For local installation, see the [user guide](Phase3/docs/USER_GUIDE.md) and [technical README](Phase3/README.md). From Phase3 with Python 3.12 and an activated environment, run `python -m pip install -r requirements.txt` and `python -m streamlit run app.py` after obtaining the authorized model artifact.
+
+Documentation: [Dataset card](Phase3/docs/DATASET_CARD.md) · [Model card](Phase3/docs/MODEL_CARD.md) · [Reproducibility](Phase3/docs/REPRODUCIBILITY.md) · [AI statement](Phase3/docs/AI_STATEMENT.md) · [Credits](Phase3/docs/CREDITS.md).
+
+Existing raw data and annotation records require redistribution review; their presence in Git does not establish permission to publish them. The annotation interface link below is historical and its current availability has not been verified.
+
 ## Overview
 
 This project investigates sarcasm detection in **Turkish–English code-switched online discourse**, particularly conversations involving television series, films, actors, characters, and storylines.
@@ -107,7 +119,7 @@ The internal pilot produced:
 
 These internal annotations were used to evaluate the annotation setup and are **not considered final ground-truth labels**.
 
-Final ground-truth labels will be determined after evaluating **inter-annotator agreement** and reviewing cases with substantial disagreement.
+Final ground-truth labels were established by strict majority voting across five annotators.
 
 ## Expanded Dataset Annotation
 
@@ -125,14 +137,14 @@ Each CSV preserves the original dataset columns and adds `label` and `ambiguity_
 
 The annotation interface uses **Potato**, and annotation records are backed up to a private Hugging Face dataset repository before export and conversion to CSV. The individual files preserve each annotator's judgments for agreement analysis.
 
-The next steps are to:
+The subsequent analysis included:
 
 1. Calculate pairwise Cohen's kappa and overall Fleiss' kappa across the five annotators.
 2. Examine disagreements and ambiguous examples.
 3. Review examples flagged for unclear or unnatural language mixing.
 4. Establish final ground-truth labels for model development and evaluation.
 
-The original [`Dataset/unlabeled_data.csv`](Dataset/unlabeled_data.csv) remains unlabeled; final consensus labels have not yet been established.
+The original unlabeled file remains unchanged. Final consensus labels were established separately; all 800 official labels matched strict majority voting.
 
 For full details, see [`Dataset/labeled_data/README.md`](Dataset/labeled_data/README.md).
 
@@ -164,8 +176,8 @@ Annotation materials are available in the [`Annotation`](Annotation/) directory:
 
 Project proposal materials are available in the [`Proposal`](Proposal/) directory:
 
-- [`Original_Proposal.pdf`](Proposal/Original_Proposal.pdf) — original project proposal
-- [`Updated_Proposal.pdf`](Proposal/Updated_Proposal.pdf) — updated project proposal
+- [`Original_Proposal.docx.pdf`](Proposal/Original_Proposal.docx.pdf) — original project proposal
+- [`Updated_Proposal.docx.pdf`](Proposal/Updated_Proposal.docx.pdf) — updated project proposal
 - [`Changes_from_Proposal.md`](Proposal/Changes_from_Proposal.md) — summary of changes made after proposal feedback
 
 ## Project Workflow
@@ -174,16 +186,20 @@ The overall project workflow is:
 
 **Data Collection → Annotation Guidelines → Pilot Dataset → Annotation Interface → Internal Pilot → Dataset Expansion (800 Examples) → Independent Human Annotation (5 Annotators) → Inter-Annotator Agreement → Disagreement Resolution → Ground-Truth Labels → Modeling and Evaluation**
 
-## Planned Modeling
+## Phase 2 and Phase 3: Modeling and Evaluation
 
-After completing the annotation and dataset-development stages, the project will evaluate sarcasm classification approaches including:
+The project evaluated TF-IDF baselines, six reproduced competition runs, ChatGPT zero-shot classification, contextual models, synthetic augmentation, multilingual embeddings, fine-tuned mBERT and XLM-R, and hybrid feature fusion. See [Phase 3 technical README](Phase3/README.md) for the full methodology and results.
 
-- **TF-IDF + Logistic Regression** as a baseline
-- **Transformer-based models** for contextual sarcasm classification
+| Model | Full-test Macro-F1 |
+|---|---:|
+| SarcasmLens V2 — Hybrid Logistic Regression | 52.27% |
+| SarcasmLens V3 — fine-tuned mBERT fusion | 49.21% |
+| Best reproduced competition run | 44.48% |
+| Original Phase 2a ML baseline | 39.49% |
+| ChatGPT zero-shot | 36.42% |
+| Majority baseline | 30.14% |
 
-The models will be evaluated on their ability to identify sarcasm in Turkish–English code-switched text.
-
-The evaluation will consider classification performance and the challenges associated with bilingual language use, conversational context, and ambiguous expressions.
+Five annotators produced 4,000 judgments. Fleiss' kappa was 0.1277; 599 examples had disagreement. The 640/160 train/test split contains only six/two sarcastic examples respectively. Phase 3 investigated 288 additional AI-generated training examples separately; the selected model uses only the original 640 training examples, which may include Phase 1 adaptations. The test set was repeatedly examined, so model selection and reported test performance are retrospective.
 
 ## Dataset Limitations
 
@@ -201,65 +217,16 @@ These limitations will be considered when interpreting annotation agreement and 
 ## Repository Structure
 
 ```text
-Detecting-Sarcasm-in-Code-Switched-Turkish-English-Fan-Discourse/
-│
-├── README.md
-│
-├── Dataset/
-│   ├── pilot_data.csv
-│   ├── unlabeled_data.csv
-│   ├── labeled_data/
-│   │   ├── labeled_data_annotator1.csv
-│   │   ├── labeled_data_annotator2.csv
-│   │   ├── labeled_data_annotator3.csv
-│   │   ├── labeled_data_annotator4.csv
-│   │   ├── labeled_data_annotator5.csv
-│   │   └── README.md
-│   ├── Data_Collection_Criteria.md
-│   ├── LICENSE.md
-│   └── README.md
-│
-├── Annotation/
-│   ├── README.md
-│   ├── Guidelines/
-│   │   └── Annotation_Guidelines.md
-│   └── Interface/
-│       ├── config.yaml
-│       ├── Dockerfile
-│       ├── requirements.txt
-│       └── layouts/
-│
-└── Proposal/
-    ├── Original_Proposal.pdf
-    ├── Updated_Proposal.pdf
-    └── Changes_from_Proposal.md
+README.md
+Proposal/       # Original and revised proposals
+Annotation/     # Guidelines and annotation interface
+Dataset/        # Dataset documentation and existing records
+Phase3/         # Application, research scripts, results and documentation
 ```
 
 ## Current Status
 
-**Phase 1: Dataset Development and Annotation**
-
-- [x] Pilot dataset collected (50 examples)
-- [x] Data collection criteria defined
-- [x] Annotation guidelines developed
-- [x] Potato annotation interface implemented
-- [x] Annotation workflow tested
-- [x] Internal 50-item pilot completed
-- [x] Dataset documentation and licensing prepared
-- [x] Dataset expanded to 800 examples
-- [x] Expanded unlabeled dataset uploaded to GitHub
-- [x] Independent human annotation of the expanded dataset (five annotators)
-- [x] Five annotation CSV files organized in `Dataset/labeled_data/`
-- [x] Annotation records backed up to Hugging Face and exported to CSV
-- [ ] Inter-annotator agreement analysis
-- [ ] Disagreement resolution and ground-truth labels
-
-**Phase 2: Modeling and Evaluation**
-
-- [ ] Dataset preprocessing and preparation
-- [ ] TF-IDF + Logistic Regression baseline
-- [ ] Transformer-based sarcasm classification
-- [ ] Model evaluation and comparison
+Dataset development, five-annotator labeling, agreement analysis, majority-vote labels, baseline reproduction, model training, evaluation and local application testing are complete. Public hosting, hosted latency, external user testing and release permission review remain pending.
 
 ## License
 

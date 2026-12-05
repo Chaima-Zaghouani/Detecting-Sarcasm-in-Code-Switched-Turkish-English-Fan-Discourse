@@ -1,0 +1,4 @@
+class,ground_truth,predicted
+non-sarcastic,132,119
+ambiguous,26,14
+sarcastic,2,27

@@ -1,0 +1,20 @@
+{
+    "candidates_compared": 3,
+    "training_samples": 640,
+    "test_samples": 160,
+    "all_reference_predictions_matched": true,
+    "best_macro_f1_model": "jayden_run1",
+    "best_macro_f1": 0.4447666390499862,
+    "fastest_model": "phase2a_tfidf_logreg",
+    "fastest_mean_latency_ms": 0.9120316666666667,
+    "smallest_model": "phase2a_tfidf_logreg",
+    "smallest_model_size_mib": 0.8462352752685547,
+    "all_cpu_compatible": true,
+    "paid_api_required": false,
+    "data_augmentation_used": false,
+    "final_model_selection": "jayden_run1",
+    "deployed_latency_status": "Pending",
+    "deployment_model_version": "v1",
+    "deployment_model_file": "sarcasmlens_v1.joblib",
+    "selection_status": "Completed"
+}

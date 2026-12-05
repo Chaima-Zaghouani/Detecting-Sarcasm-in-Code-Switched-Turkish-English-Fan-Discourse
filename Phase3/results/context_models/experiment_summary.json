@@ -1,0 +1,36 @@
+{
+    "experiment": "context_aware_synthetic_augmentation",
+    "new_candidates": 6,
+    "total_compared_candidates": 9,
+    "architectures": [
+        "context_lr",
+        "context_svm"
+    ],
+    "dataset_versions": [
+        "V1",
+        "V2",
+        "V3"
+    ],
+    "input_features": [
+        "parent_comment",
+        "reply"
+    ],
+    "validation": "same_original_only_grouped_folds",
+    "selected_candidate": "reply_lr_v1",
+    "selection_metric": "mean_cv_macro_f1",
+    "original_train_unchanged": true,
+    "original_test_unchanged": true,
+    "human_verification_completed": false,
+    "test_evaluation": "retrospective",
+    "test_sarcastic_support": 2,
+    "confidence_calibrated": false,
+    "deployed_latency_measured": false,
+    "limitations": [
+        "Synthetic labels are not independently verified",
+        "Only six original sarcastic training samples",
+        "Only two sarcastic test samples",
+        "Original test errors were previously examined",
+        "SVM requires calibration for probability output",
+        "Previous and current latency operations differ"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "majority_class": "non-sarcastic",
+    "majority_count": 528,
+    "minority_class": "sarcastic",
+    "minority_count": 6,
+    "imbalance_ratio": 88.0
+}

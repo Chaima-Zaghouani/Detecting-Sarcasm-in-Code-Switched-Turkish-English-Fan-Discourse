@@ -1,0 +1,109 @@
+{
+    "experiment": "preliminary_synthetic_augmentation",
+    "architecture": "Word + Character TF-IDF + Logistic Regression",
+    "input_features": [
+        "reply"
+    ],
+    "class_weight": "balanced",
+    "regularization_C": 2.0,
+    "random_seed": 42,
+    "split_seed": 42,
+    "n_splits": 3,
+    "validation_policy": "original-only grouped folds",
+    "selection_metric": "mean_cv_macro_f1",
+    "cv_selected_version": "V1",
+    "original_train_unchanged": true,
+    "original_test_unchanged": true,
+    "synthetic_provenance_preserved": true,
+    "human_verification_completed": false,
+    "test_evaluation_type": "retrospective",
+    "test_sarcastic_support": 2,
+    "confidence_calibrated": false,
+    "latency_type": "local CPU predict_proba",
+    "deployed_latency_measured": false,
+    "cv_results": [
+        {
+            "version": "V1",
+            "mean_macro_f1": 0.370250338604174,
+            "std_macro_f1": 0.027801235692610567,
+            "mean_accuracy": 0.8219180085706346,
+            "mean_training_seconds": 0.48153736667397123,
+            "pooled_oof_macro_f1": 0.3752109959006511
+        },
+        {
+            "version": "V2",
+            "mean_macro_f1": 0.3491908933916374,
+            "std_macro_f1": 0.04104904706137762,
+            "mean_accuracy": 0.7828382548666871,
+            "mean_training_seconds": 0.5827871999936178,
+            "pooled_oof_macro_f1": 0.35602857495199336
+        },
+        {
+            "version": "V3",
+            "mean_macro_f1": 0.30190927632620507,
+            "std_macro_f1": 0.015798286586798004,
+            "mean_accuracy": 0.7781434191859359,
+            "mean_training_seconds": 0.7147634999904161,
+            "pooled_oof_macro_f1": 0.30243255485973936
+        }
+    ],
+    "test_results": [
+        {
+            "version": "V1",
+            "training_samples": 640,
+            "synthetic_samples": 0,
+            "test_samples": 160,
+            "macro_f1": 0.4447666390499862,
+            "accuracy": 0.8625,
+            "non_sarcastic_f1": 0.9225352112676056,
+            "ambiguous_f1": 0.4117647058823529,
+            "sarcastic_f1": 0.0,
+            "training_seconds": 0.7219162000110373,
+            "mean_latency_ms": 1.2080745833333333,
+            "median_latency_ms": 1.0385,
+            "p95_latency_ms": 2.244819999999998,
+            "model_size_mib": 1.4965019226074219,
+            "model_file": "sarcasmlens_augmentation_v1.joblib",
+            "model_sha256": "2fb35cc19f63028b690d04c0032ab762f194b38d924598050f693aec07ab1e75",
+            "selected_by_cv": true
+        },
+        {
+            "version": "V2",
+            "training_samples": 834,
+            "synthetic_samples": 194,
+            "test_samples": 160,
+            "macro_f1": 0.4263048635824436,
+            "accuracy": 0.83125,
+            "non_sarcastic_f1": 0.9039145907473309,
+            "ambiguous_f1": 0.375,
+            "sarcastic_f1": 0.0,
+            "training_seconds": 0.9279122999869287,
+            "mean_latency_ms": 1.2398902083333334,
+            "median_latency_ms": 1.07605,
+            "p95_latency_ms": 2.3951649999999995,
+            "model_size_mib": 1.5446014404296875,
+            "model_file": "sarcasmlens_augmentation_v2.joblib",
+            "model_sha256": "317f8c6546183d0a3e1d00b209e8707a4673b3cd935ab7a6917d0c44f64a7e35",
+            "selected_by_cv": false
+        },
+        {
+            "version": "V3",
+            "training_samples": 928,
+            "synthetic_samples": 288,
+            "test_samples": 160,
+            "macro_f1": 0.36263819475995757,
+            "accuracy": 0.8125,
+            "non_sarcastic_f1": 0.8943661971830986,
+            "ambiguous_f1": 0.1935483870967742,
+            "sarcastic_f1": 0.0,
+            "training_seconds": 0.8084379000356421,
+            "mean_latency_ms": 1.2196702083333333,
+            "median_latency_ms": 1.0526,
+            "p95_latency_ms": 2.3069599999999992,
+            "model_size_mib": 1.5632438659667969,
+            "model_file": "sarcasmlens_augmentation_v3.joblib",
+            "model_sha256": "8fc2aa18fbceaa398396c10b1e410a32f6b01be83d39a195c11e0c6deac388a8",
+            "selected_by_cv": false
+        }
+    ]
+}

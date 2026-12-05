@@ -1,0 +1,16 @@
+annotator,class,count,percentage
+annotator1,non-sarcastic,593,74.125
+annotator1,ambiguous,199,24.875
+annotator1,sarcastic,8,1.0
+annotator2,non-sarcastic,602,75.25
+annotator2,ambiguous,191,23.875
+annotator2,sarcastic,7,0.8750000000000001
+annotator3,non-sarcastic,558,69.75
+annotator3,ambiguous,234,29.25
+annotator3,sarcastic,8,1.0
+annotator4,non-sarcastic,531,66.375
+annotator4,ambiguous,263,32.875
+annotator4,sarcastic,6,0.75
+annotator5,non-sarcastic,531,66.375
+annotator5,ambiguous,264,33.0
+annotator5,sarcastic,5,0.625

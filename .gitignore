@@ -1,0 +1,26 @@
+# Python environments
+.venv/
+.venv_*/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db

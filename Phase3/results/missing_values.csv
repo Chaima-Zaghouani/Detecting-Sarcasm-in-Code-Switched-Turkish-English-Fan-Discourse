@@ -1,0 +1,17 @@
+dataset,column,missing_values,blank_values,missing_percentage
+train,id,0,0,0.0
+train,platform,0,0,0.0
+train,parent_comment,0,0,0.0
+train,reply,0,0,0.0
+train,language_mix,0,0,0.0
+train,ground_truth,0,0,0.0
+test,id,0,0,0.0
+test,platform,0,0,0.0
+test,parent_comment,0,0,0.0
+test,reply,0,0,0.0
+test,language_mix,0,0,0.0
+solution,id,0,0,0.0
+solution,ground_truth,0,0,0.0
+solution,Usage,0,0,0.0
+sample_submission,id,0,0,0.0
+sample_submission,ground_truth,0,0,0.0

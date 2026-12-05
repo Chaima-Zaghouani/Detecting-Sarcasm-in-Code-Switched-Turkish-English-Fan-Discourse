@@ -1,0 +1,55 @@
+model_id,model_name,actual,predicted,count,is_error,error_type
+jayden_run1,Jayden Run 1,non-sarcastic,ambiguous,1,True,non-sarcastic -> ambiguous
+jayden_run1,Jayden Run 1,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+jayden_run1,Jayden Run 1,ambiguous,non-sarcastic,19,True,ambiguous -> non-sarcastic
+jayden_run1,Jayden Run 1,ambiguous,sarcastic,0,True,ambiguous -> sarcastic
+jayden_run1,Jayden Run 1,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+jayden_run1,Jayden Run 1,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+jayden_run2,Jayden Run 2,non-sarcastic,ambiguous,2,True,non-sarcastic -> ambiguous
+jayden_run2,Jayden Run 2,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+jayden_run2,Jayden Run 2,ambiguous,non-sarcastic,19,True,ambiguous -> non-sarcastic
+jayden_run2,Jayden Run 2,ambiguous,sarcastic,0,True,ambiguous -> sarcastic
+jayden_run2,Jayden Run 2,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+jayden_run2,Jayden Run 2,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+jayden_run3,Jayden Run 3,non-sarcastic,ambiguous,8,True,non-sarcastic -> ambiguous
+jayden_run3,Jayden Run 3,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+jayden_run3,Jayden Run 3,ambiguous,non-sarcastic,20,True,ambiguous -> non-sarcastic
+jayden_run3,Jayden Run 3,ambiguous,sarcastic,0,True,ambiguous -> sarcastic
+jayden_run3,Jayden Run 3,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+jayden_run3,Jayden Run 3,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+abdulhakim_run1,Abdulhakim Run 1,non-sarcastic,ambiguous,22,True,non-sarcastic -> ambiguous
+abdulhakim_run1,Abdulhakim Run 1,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+abdulhakim_run1,Abdulhakim Run 1,ambiguous,non-sarcastic,16,True,ambiguous -> non-sarcastic
+abdulhakim_run1,Abdulhakim Run 1,ambiguous,sarcastic,0,True,ambiguous -> sarcastic
+abdulhakim_run1,Abdulhakim Run 1,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+abdulhakim_run1,Abdulhakim Run 1,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+belhassen_run1,Belhassen Run 1,non-sarcastic,ambiguous,4,True,non-sarcastic -> ambiguous
+belhassen_run1,Belhassen Run 1,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+belhassen_run1,Belhassen Run 1,ambiguous,non-sarcastic,25,True,ambiguous -> non-sarcastic
+belhassen_run1,Belhassen Run 1,ambiguous,sarcastic,0,True,ambiguous -> sarcastic
+belhassen_run1,Belhassen Run 1,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+belhassen_run1,Belhassen Run 1,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+belhassen_run3,Belhassen Run 3,non-sarcastic,ambiguous,21,True,non-sarcastic -> ambiguous
+belhassen_run3,Belhassen Run 3,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+belhassen_run3,Belhassen Run 3,ambiguous,non-sarcastic,16,True,ambiguous -> non-sarcastic
+belhassen_run3,Belhassen Run 3,ambiguous,sarcastic,1,True,ambiguous -> sarcastic
+belhassen_run3,Belhassen Run 3,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+belhassen_run3,Belhassen Run 3,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+phase2a_ml,Phase 2a ML,non-sarcastic,ambiguous,16,True,non-sarcastic -> ambiguous
+phase2a_ml,Phase 2a ML,non-sarcastic,sarcastic,1,True,non-sarcastic -> sarcastic
+phase2a_ml,Phase 2a ML,ambiguous,non-sarcastic,17,True,ambiguous -> non-sarcastic
+phase2a_ml,Phase 2a ML,ambiguous,sarcastic,1,True,ambiguous -> sarcastic
+phase2a_ml,Phase 2a ML,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+phase2a_ml,Phase 2a ML,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+chatgpt,ChatGPT,non-sarcastic,ambiguous,11,True,non-sarcastic -> ambiguous
+chatgpt,ChatGPT,non-sarcastic,sarcastic,20,True,non-sarcastic -> sarcastic
+chatgpt,ChatGPT,ambiguous,non-sarcastic,18,True,ambiguous -> non-sarcastic
+chatgpt,ChatGPT,ambiguous,sarcastic,5,True,ambiguous -> sarcastic
+chatgpt,ChatGPT,sarcastic,non-sarcastic,0,True,sarcastic -> non-sarcastic
+chatgpt,ChatGPT,sarcastic,ambiguous,0,True,sarcastic -> ambiguous
+majority_baseline,Majority baseline,non-sarcastic,ambiguous,0,True,non-sarcastic -> ambiguous
+majority_baseline,Majority baseline,non-sarcastic,sarcastic,0,True,non-sarcastic -> sarcastic
+majority_baseline,Majority baseline,ambiguous,non-sarcastic,26,True,ambiguous -> non-sarcastic
+majority_baseline,Majority baseline,ambiguous,sarcastic,0,True,ambiguous -> sarcastic
+majority_baseline,Majority baseline,sarcastic,non-sarcastic,2,True,sarcastic -> non-sarcastic
+majority_baseline,Majority baseline,sarcastic,ambiguous,0,True,sarcastic -> ambiguous

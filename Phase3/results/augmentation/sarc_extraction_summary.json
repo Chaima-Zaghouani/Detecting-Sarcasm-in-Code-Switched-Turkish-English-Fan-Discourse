@@ -1,0 +1,20 @@
+{
+    "total_rows": 1010826,
+    "source_sarcastic": 505413,
+    "source_non_sarcastic": 505413,
+    "invalid_labels": 0,
+    "missing_context_or_reply": 55,
+    "language_candidates": 656891,
+    "original_dataset_overlap": 0,
+    "original_test_parent_overlap": 1,
+    "duplicate_candidates": 7827,
+    "retained_candidates": 649063,
+    "sarcastic_candidates": 337538,
+    "non_sarcastic_candidates": 311525,
+    "fan_candidates": 65326,
+    "fan_sarcastic_candidates": 33282,
+    "fan_non_sarcastic_candidates": 32044,
+    "verified_samples": 0,
+    "synthetic_samples": 0,
+    "original_dataset_modified": false
+}

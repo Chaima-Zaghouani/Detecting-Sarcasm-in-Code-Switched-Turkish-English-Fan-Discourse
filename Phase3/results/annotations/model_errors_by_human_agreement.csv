@@ -1,0 +1,5 @@
+agreement_level,samples,mean_models_wrong,mean_model_error_rate,common_mistakes,common_mistake_rate
+Unanimous (5/5),42,1.0,0.16666666666666666,5.0,0.11904761904761904
+Strong majority (4/5),66,0.7272727272727273,0.12121212121212122,3.0,0.045454545454545456
+Weak majority (3/5),52,1.8461538461538463,0.3076923076923077,14.0,0.2692307692307692
+No majority (2/5),0,,,,

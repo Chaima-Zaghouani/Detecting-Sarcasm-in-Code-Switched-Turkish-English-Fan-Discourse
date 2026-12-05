@@ -1,0 +1,21 @@
+{
+  "evaluation": "retrospective; test previously examined",
+  "test_samples": 160,
+  "training_or_tuning": false,
+  "device": "CPU FP32",
+  "threads": 1,
+  "labels": [
+    "non-sarcastic",
+    "ambiguous",
+    "sarcastic"
+  ],
+  "probabilities_calibrated": false,
+  "test_sha256": "b7b590b0536577df8130386d3374330485e843f8f3d37d4537d586237b76b8aa",
+  "solution_sha256": "1262ee27915701d057ae0119a7d49ce904822e7cc28a7700ff1813b669371e34",
+  "v2_reference_prediction_parity": true,
+  "both_correct": 124,
+  "v2_only_correct": 6,
+  "v3_only_correct": 0,
+  "both_wrong": 30,
+  "prediction_agreement": 0.9625
+}

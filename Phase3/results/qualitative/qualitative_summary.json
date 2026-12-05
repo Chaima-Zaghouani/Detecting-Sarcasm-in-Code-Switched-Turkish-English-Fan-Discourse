@@ -1,0 +1,32 @@
+{
+    "test_samples": 160,
+    "competition_models": 6,
+    "nontrivial_models_analyzed": 8,
+    "majority_baseline_included": true,
+    "common_mistake_definition": "Incorrectly classified by at least four of six competition models",
+    "common_mistakes": 22,
+    "all_six_wrong": 15,
+    "all_six_correct": 96,
+    "all_eight_wrong": 9,
+    "selected_model_errors": 22,
+    "chatgpt_errors": 54,
+    "chatgpt_false_sarcasm_predictions": 25,
+    "sarcastic_test_samples": 2,
+    "v1_correct_sarcastic_samples": 0,
+    "chatgpt_correct_sarcastic_samples": 2,
+    "both_correct": 100,
+    "only_v1_correct": 38,
+    "only_chatgpt_correct": 6,
+    "both_wrong": 16,
+    "manual_review_samples": 43,
+    "manual_review_status": "Requires human interpretation; review template prepared",
+    "dataset_modified": false,
+    "models_retrained": false,
+    "augmentation_used": false,
+    "limitations": [
+        "Only two sarcastic test samples",
+        "Error categories require manual interpretation",
+        "Annotation disagreement does not establish the cause of a model error",
+        "Observed test errors must not be used to construct targeted training examples for evaluation on the same test set"
+    ]
+}

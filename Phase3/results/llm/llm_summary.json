@@ -1,0 +1,29 @@
+{
+    "experiment": "Phase 3 full-test zero-shot ChatGPT",
+    "evaluation_samples": 160,
+    "batches": 16,
+    "batch_size": 10,
+    "all_predictions_validated": true,
+    "paid_api_used": false,
+    "full_macro_f1": 0.3642373036589275,
+    "full_accuracy": 0.6625,
+    "public_macro_f1": 0.29937828790052606,
+    "private_macro_f1": 0.43159722222222224,
+    "correct_predictions": 106,
+    "incorrect_predictions": 54,
+    "prediction_distribution": {
+        "non-sarcastic": 119,
+        "ambiguous": 14,
+        "sarcastic": 27
+    },
+    "llm_rank": 7,
+    "total_compared_approaches": 9,
+    "best_full_test_model": "jayden_run1",
+    "best_full_test_macro_f1": 0.4447666390499862,
+    "original_phase2a_llm_macro_f1": 0.2823529411764706,
+    "phase3_llm_matched_50_macro_f1": 0.305668016194332,
+    "original_phase2a_llm_preserved": true,
+    "competition_predictions": "Reproduced from participant notebooks",
+    "llm_latency": "Not measured under controlled conditions",
+    "reproducibility_limitation": "Manual ChatGPT interface; exact model snapshot and deterministic inference are not guaranteed."
+}

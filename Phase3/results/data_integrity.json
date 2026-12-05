@@ -1,0 +1,12 @@
+{
+    "duplicate_train_rows": 0,
+    "duplicate_test_rows": 0,
+    "duplicate_train_ids": 0,
+    "duplicate_test_ids": 0,
+    "shared_train_test_ids": 0,
+    "shared_normalized_parent_comments": 21,
+    "shared_normalized_replies": 0,
+    "shared_parent_reply_pairs": 0,
+    "test_solution_ids_match": true,
+    "test_sample_ids_match": true
+}

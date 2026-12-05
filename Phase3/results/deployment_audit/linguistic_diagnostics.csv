@@ -1,0 +1,6 @@
+example,parent_comment,reply,intended_label,prediction,confidence,latency_ms,explicit_s_marker,irony_phrase_count,sentiment_contrast,parent_negative_tokens,reply_positive_tokens,prob_ambiguous,prob_non-sarcastic,prob_sarcastic
+Literal praise,Yeni bölüm nasıldı?,Bence it was really good.,non-sarcastic,non-sarcastic,0.9821864597881816,5.332,False,0,False,,good,0.017251451301560614,0.9821864597881816,0.0005620889102577877
+Ambiguous reaction,Yeni transfer hakkında ne düşünüyorsun?,"Interesting choice, bakalım.",ambiguous,non-sarcastic,0.8091159808155313,5.0283,False,0,False,,,0.19012186661897226,0.8091159808155313,0.0007621525654964025
+Mock praise,Takım yine kaybetti.,"Harika, another perfect performance!",sarcastic,non-sarcastic,0.9991136452106201,5.0424,False,0,False,,harika; perfect,0.0008557186277633194,0.9991136452106201,3.0636161616546415e-05
+Explicit irony marker,Takım son sırada.,Tabii ki we are the best team ever /s,sarcastic,non-sarcastic,0.9632465570889989,4.6267,True,1,False,,best,0.035252358777702705,0.9632465570889989,0.0015010841332984011
+Sentiment contrast diagnostic,Takım berbat oynadı.,"Harika, what a perfect game!",sarcastic,non-sarcastic,0.9983650157493059,4.7169,False,0,True,berbat,harika; perfect,0.0016058068978754998,0.9983650157493059,2.9177352818533533e-05

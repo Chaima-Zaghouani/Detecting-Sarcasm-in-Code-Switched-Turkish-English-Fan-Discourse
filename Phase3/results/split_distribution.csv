@@ -1,0 +1,7 @@
+Usage,ground_truth,count,percentage
+Private,ambiguous,13,16.25
+Private,non-sarcastic,66,82.5
+Private,sarcastic,1,1.25
+Public,ambiguous,13,16.25
+Public,non-sarcastic,66,82.5
+Public,sarcastic,1,1.25

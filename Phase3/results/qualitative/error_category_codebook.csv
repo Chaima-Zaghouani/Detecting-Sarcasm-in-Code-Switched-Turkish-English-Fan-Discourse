@@ -1,0 +1,12 @@
+category,definition
+context_dependency,The intended meaning depends on the parent comment or conversational context.
+literal_vs_intended_meaning,The literal wording contrasts with the likely intended meaning.
+negative_sentiment_confusion,Direct criticism or negative sentiment may be confused with sarcasm.
+positive_sentiment_confusion,Praise or positive wording may be interpreted literally despite irony.
+code_switching,Interpretation depends on the interaction between Turkish and English expressions.
+slang_or_idiom,"Informal language, idioms, cultural references or domain-specific expressions."
+emoji_or_punctuation,"Emojis, punctuation or formatting provide relevant pragmatic cues."
+insufficient_context,Available information does not establish whether the reply is sarcastic.
+annotation_disagreement,Human annotators disagree and the reviewer identifies genuine interpretive uncertainty.
+other,Another evidence-supported explanation.
+undetermined,No defensible explanation can be established.

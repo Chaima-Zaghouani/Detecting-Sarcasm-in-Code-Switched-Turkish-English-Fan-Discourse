@@ -1,0 +1,10 @@
+model_id,split,class,precision,recall,f1,support,predicted_count
+chatgpt_zero_shot_full,Full,non-sarcastic,0.8487394957983193,0.7651515151515151,0.8047808764940239,132,119
+chatgpt_zero_shot_full,Full,ambiguous,0.21428571428571427,0.11538461538461539,0.15,26,14
+chatgpt_zero_shot_full,Full,sarcastic,0.07407407407407407,1.0,0.13793103448275862,2,27
+chatgpt_zero_shot_full,Public,non-sarcastic,0.8421052631578947,0.7272727272727273,0.7804878048780488,66,57
+chatgpt_zero_shot_full,Public,ambiguous,0.0,0.0,0.0,13,7
+chatgpt_zero_shot_full,Public,sarcastic,0.0625,1.0,0.11764705882352941,1,16
+chatgpt_zero_shot_full,Private,non-sarcastic,0.8548387096774194,0.803030303030303,0.828125,66,62
+chatgpt_zero_shot_full,Private,ambiguous,0.42857142857142855,0.23076923076923078,0.3,13,7
+chatgpt_zero_shot_full,Private,sarcastic,0.09090909090909091,1.0,0.16666666666666666,1,11

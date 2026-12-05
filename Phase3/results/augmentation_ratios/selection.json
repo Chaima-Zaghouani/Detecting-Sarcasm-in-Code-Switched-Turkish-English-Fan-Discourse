@@ -1,0 +1,9 @@
+{
+  "selected_candidate": "reply_aug0_weight2",
+  "selection_metric": "mean grouped CV macro F1",
+  "secondary_metric": "pooled sarcastic F1",
+  "test_labels_used": false,
+  "synthetic_human_verified": false,
+  "seed": 42,
+  "configurations": 84
+}

@@ -1,0 +1,25 @@
+model_id,model_name,agreement_level,samples,errors,error_rate
+jayden_run1,Jayden Run 1,Strong majority (4/5),66,2,0.030303030303030304
+jayden_run1,Jayden Run 1,Unanimous (5/5),42,5,0.11904761904761904
+jayden_run1,Jayden Run 1,Weak majority (3/5),52,15,0.28846153846153844
+jayden_run2,Jayden Run 2,Strong majority (4/5),66,3,0.045454545454545456
+jayden_run2,Jayden Run 2,Unanimous (5/5),42,5,0.11904761904761904
+jayden_run2,Jayden Run 2,Weak majority (3/5),52,15,0.28846153846153844
+jayden_run3,Jayden Run 3,Strong majority (4/5),66,8,0.12121212121212122
+jayden_run3,Jayden Run 3,Unanimous (5/5),42,7,0.16666666666666666
+jayden_run3,Jayden Run 3,Weak majority (3/5),52,15,0.28846153846153844
+abdulhakim_run1,Abdulhakim Run 1,Strong majority (4/5),66,14,0.21212121212121213
+abdulhakim_run1,Abdulhakim Run 1,Unanimous (5/5),42,9,0.21428571428571427
+abdulhakim_run1,Abdulhakim Run 1,Weak majority (3/5),52,17,0.3269230769230769
+belhassen_run1,Belhassen Run 1,Strong majority (4/5),66,8,0.12121212121212122
+belhassen_run1,Belhassen Run 1,Unanimous (5/5),42,6,0.14285714285714285
+belhassen_run1,Belhassen Run 1,Weak majority (3/5),52,17,0.3269230769230769
+belhassen_run3,Belhassen Run 3,Strong majority (4/5),66,13,0.19696969696969696
+belhassen_run3,Belhassen Run 3,Unanimous (5/5),42,10,0.23809523809523808
+belhassen_run3,Belhassen Run 3,Weak majority (3/5),52,17,0.3269230769230769
+phase2a_ml,Phase 2a ML,Strong majority (4/5),66,10,0.15151515151515152
+phase2a_ml,Phase 2a ML,Unanimous (5/5),42,10,0.23809523809523808
+phase2a_ml,Phase 2a ML,Weak majority (3/5),52,17,0.3269230769230769
+chatgpt,ChatGPT,Strong majority (4/5),66,17,0.25757575757575757
+chatgpt,ChatGPT,Unanimous (5/5),42,12,0.2857142857142857
+chatgpt,ChatGPT,Weak majority (3/5),52,25,0.4807692307692308

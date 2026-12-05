@@ -1,0 +1,14 @@
+{
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "threads": 1,
+  "precision": "CPU FP32 for encoder",
+  "source": "original train inputs only",
+  "seed": 42,
+  "repeats": 3,
+  "warmups": 10,
+  "cross_model_prediction_agreement": 0.99,
+  "test_access": false,
+  "notes": "Loading includes imports and checksum verification; OS file cache not cleared. RSS sampled every 10 ms; not hosted latency. Repeat parity is not GPU/CPU parity."
+}

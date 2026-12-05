@@ -1,0 +1,31 @@
+{
+    "original_train_samples": 640,
+    "original_test_samples": 160,
+    "synthetic_sarcastic_samples": 194,
+    "synthetic_ambiguous_samples": 94,
+    "total_generated_samples": 288,
+    "unique_parent_comments": 94,
+    "missing_required_values": {
+        "id": 0,
+        "parent_comment": 0,
+        "reply": 0,
+        "ground_truth": 0
+    },
+    "duplicate_ids": 0,
+    "duplicate_normalized_replies": 0,
+    "duplicate_normalized_parents": 0,
+    "invalid_labels": 0,
+    "reference_id_overlap": 0,
+    "reference_reply_overlap": 0,
+    "test_parent_overlap": 0,
+    "sarcastic_parent_overlap": 0,
+    "near_duplicate_threshold": 0.85,
+    "near_duplicate_reference_pairs": 0,
+    "near_duplicate_internal_pairs": 0,
+    "samples_flagged_for_similarity": 0,
+    "data_origin": "AI-generated synthetic",
+    "human_verification_required": true,
+    "original_dataset_modified": false,
+    "structural_validation_passed": true,
+    "similarity_review_required": false
+}

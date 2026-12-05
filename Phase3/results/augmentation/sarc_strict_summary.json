@@ -1,0 +1,11 @@
+{
+    "initial_fan_candidates": 65326,
+    "strict_candidates": 54630,
+    "removed_candidates": 10696,
+    "strict_sarcastic_candidates": 27269,
+    "strict_non_sarcastic_candidates": 27361,
+    "retention_percentage": 83.62673361295656,
+    "verified_samples": 0,
+    "synthetic_samples": 0,
+    "original_dataset_modified": false
+}

@@ -1,0 +1,114 @@
+# SarcasmLens — Reproducibility Guide
+
+**ARI 510 | University of Michigan–Flint | Chaima Zaghouani**
+
+## Scope and prerequisites
+
+This guide records the staged research workflow. It is not a verified one-command clean-room reproduction. Run commands from `Phase3/` in the authorized research repository. Raw data, individual annotations, participant notebooks, private predictions, manual LLM responses and model artifacts may require instructor-approved access. Do not publish restricted inputs. See [Dataset Card](DATASET_CARD.md) and [Credits](CREDITS.md).
+
+## Environments
+
+Use Python 3.12.10 (the recorded Windows environment). `requirements.txt` is for CPU deployment; `requirements-research.txt` and `requirements-gpu.txt` are environment snapshots, not guaranteed portable lockfiles. Create separate environments for deployment, CPU research and GPU research. For CPU research:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-research.txt
+python -m pip check
+```
+
+Review platform-specific dependencies if installation fails. GPU experiments used an RTX 4000 Ada (20 GB), PyTorch 2.11.0+cu128 and Transformers 5.26.0, with BF16. Use the existing compatible `.venv_gpu` or reconstruct it from the GPU snapshot and matching CUDA wheel source. Verify CUDA availability before training. No GPU is needed for the final V2 app.
+
+## 1. Data and competition
+
+Required inputs: `data/train.csv` (640), `data/test.csv` (160), `data/solution.csv`, `data/sample_submission.csv`, five original annotation CSVs in `data/annotations/`, and authorized participant notebooks/approaches. Test labels are evaluation-only in individual training scripts; later model development and selection were informed by previously observed test results.
+
+```powershell
+python src/data_audit.py
+python competition/reproduce_jayden.py
+python competition/reproduce_abdulhakim.py
+python competition/reproduce_belhassen.py
+python competition/evaluate_submissions.py
+python src/annotation_analysis.py
+```
+
+Expected: six reproduced participant runs; best full-test macro-F1 0.444767; 22 common mistakes (at least four of six models); Fleiss' kappa 0.12768. Reproductions match available leaderboard checks but are not recovered original predictions. Preserve original competition splits and settings.
+
+## 2. Baselines and qualitative analysis
+
+```powershell
+python baselines/reproduce_baselines.py
+python baselines/llm/prepare_llm_batches.py
+```
+
+The original Phase 2a baseline files must be present in `baselines/original/`. The new LLM experiment uses 16 batches of ten, a consistent zero-shot prompt, and manual ChatGPT web responses. Preserve the existing response files for exact scoring; do not overwrite them. For a new run, record model version, date, prompt and outputs, and do not expose test labels. LLM outputs may differ across runs.
+
+```powershell
+python baselines/llm/evaluate_llm.py
+python src/benchmark_candidates.py
+python src/select_model.py
+python src/qualitative_error_analysis.py
+```
+
+Expected original ML full-test macro-F1 0.394887; new ChatGPT baseline 0.364237. AI-assisted qualitative review of 43 samples remains pending human verification.
+
+## 3. Augmentation and CPU model experiments
+
+Use the archived revised synthetic CSVs and provenance records. Do not regenerate them if exact reproduction is intended. Synthetic data are AI-generated, not collected human posts. Human label verification remains pending.
+
+```powershell
+python data/augmentation/validate_augmentation.py
+python data/augmentation/validate_ambiguous.py
+python data/augmentation/build_augmented_datasets.py
+python src/train_augmented_models.py
+python src/train_context_models.py
+python src/train_transformer_models.py
+python src/train_augmentation_ratios.py
+python src/train_hybrid_models.py
+python src/train_final_models.py
+python src/prepare_deployment_model.py
+python src/audit_deployment_model.py
+```
+
+The frozen transformer stage requires pretrained model downloads or cached weights. Training variants contain 640, 834 and 928 samples. New experiments use three grouped validation folds by normalized parent comment, with synthetic samples restricted to training folds. Preserve the saved folds and seed settings. V2 deployment uses only original training data, despite the similar dataset-version naming.
+
+## 4. Fine-tuning and fusion experiments
+
+Switch to the compatible GPU environment. Preserve pretrained revisions, seeds, fold assignments and checkpoints. The fixed-epoch fusion experiment uses five epochs without outer-validation checkpoint selection.
+
+```powershell
+python src/train_finetuned_transformers.py
+python src/train_transformer_fusion.py
+python src/validate_fusion_fixed_epochs.py
+python src/train_final_fusion_model.py
+```
+
+Expected fixed-epoch mBERT fusion mean grouped CV macro-F1: 0.470240. The final V3 model uses all 640 original training samples. GPU and library differences can affect exact reproducibility.
+
+## 5. Final evaluation and deployment selection
+
+Use an environment containing both models' dependencies, including PyTorch, Transformers and psutil for the V3 CPU benchmark. Both final model artifacts and metadata must exist.
+
+```powershell
+python src/benchmark_final_fusion.py
+python src/evaluate_final_fusion.py
+python src/finalize_model_selection.py
+```
+
+| Metric | V2 hybrid LR | V3 mBERT fusion |
+|---|---:|---:|
+| Mean grouped CV macro-F1 | 0.453577 | 0.470240 |
+| Full-test macro-F1 | 0.522742 | 0.492070 |
+| Full-test accuracy | 0.8125 | 0.7750 |
+| Mean local CPU latency (ms) | 3.635 | 149.125 |
+| Artifact size (MiB) | 2.344 | 683.635 |
+
+Benchmark protocol: one CPU thread, 100 original training inputs, ten warmups, three repeats (300 timed predictions per model), separate processes; V3 CPU FP32. RSS sampled every 10 ms. Timing varies by hardware and software. Macro-F1 includes all three labels. V2 is the retrospective deployment choice, not the CV winner among the final pair. An independent evaluation is needed; the original test set contains only two sarcastic samples.
+
+## 6. Verify outputs and launch
+
+Check `results/competition/`, `results/annotations/`, `results/baselines/`, `results/llm/`, `results/fusion_fixed_epochs/`, `results/final_fusion_benchmark/`, `results/final_fusion_evaluation/` and `results/final_selection/`. Verify the V2 artifact checksum against `results/final_selection/selection_decision.json`, and retain the metadata. Expected deployment audit: 160/160 prediction parity and six of six input checks passed. Run the lightweight app using [User Guide](USER_GUIDE.md). Hosted performance and external user testing are separate pending checks.
+
+## Reproduction limitations
+
+Commands reflect the recorded project workflow; not every script and prerequisite was independently inspected for this guide, and a complete clean-room run has not been performed. Inspect script configurations and missing-file errors before execution. Back up existing results and artifacts before rerunning training or batch preparation. Exact manual LLM outputs, source provenance, redistribution permissions and human verification must be preserved or resolved separately. See [AI Statement](AI_STATEMENT.md) for AI assistance and synthetic data disclosure.

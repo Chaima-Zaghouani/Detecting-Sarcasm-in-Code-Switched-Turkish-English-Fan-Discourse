@@ -1,0 +1,5 @@
+outcome,samples,percentage
+Both correct,100,62.5
+Only SarcasmLens V1 correct,38,23.75
+Only ChatGPT correct,6,3.75
+Both incorrect,16,10.0

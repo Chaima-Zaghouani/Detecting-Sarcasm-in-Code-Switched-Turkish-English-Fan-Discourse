@@ -1,0 +1,4 @@
+dataset_version,non_sarcastic,ambiguous,sarcastic,original_samples,synthetic_samples,total_training_samples,test_samples,synthetic_percentage
+V1,528,106,6,640,0,640,160,0.0
+V2,528,106,200,640,194,834,160,23.2614
+V3,528,200,200,640,288,928,160,31.0345

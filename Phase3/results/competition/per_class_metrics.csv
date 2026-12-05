@@ -1,0 +1,64 @@
+participant,run,model_id,approach,prediction_source,split,class,precision,recall,f1,support,predicted_count
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Full,non-sarcastic,0.8618421052631579,0.9924242424242424,0.9225352112676056,132,152
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Full,ambiguous,0.875,0.2692307692307692,0.4117647058823529,26,8
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Full,sarcastic,0.0,0.0,0.0,2,0
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Public,non-sarcastic,0.8552631578947368,0.9848484848484849,0.9154929577464789,66,76
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Public,ambiguous,0.75,0.23076923076923078,0.35294117647058826,13,4
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Public,sarcastic,0.0,0.0,0.0,1,0
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Private,non-sarcastic,0.868421052631579,1.0,0.9295774647887324,66,76
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Private,ambiguous,1.0,0.3076923076923077,0.47058823529411764,13,4
+Jayden Farrell,Run 1,jayden_run1,Reply word/char TF-IDF + LR,reproduced,Private,sarcastic,0.0,0.0,0.0,1,0
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Full,non-sarcastic,0.8609271523178808,0.9848484848484849,0.9187279151943463,132,151
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Full,ambiguous,0.7777777777777778,0.2692307692307692,0.4,26,9
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Full,sarcastic,0.0,0.0,0.0,2,0
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Public,non-sarcastic,0.8552631578947368,0.9848484848484849,0.9154929577464789,66,76
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Public,ambiguous,0.75,0.23076923076923078,0.35294117647058826,13,4
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Public,sarcastic,0.0,0.0,0.0,1,0
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Private,non-sarcastic,0.8666666666666667,0.9848484848484849,0.9219858156028369,66,75
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Private,ambiguous,0.8,0.3076923076923077,0.4444444444444444,13,5
+Jayden Farrell,Run 2,jayden_run2,Context and metadata TF-IDF + LR,reproduced,Private,sarcastic,0.0,0.0,0.0,1,0
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Full,non-sarcastic,0.8493150684931506,0.9393939393939394,0.8920863309352518,132,146
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Full,ambiguous,0.42857142857142855,0.23076923076923078,0.3,26,14
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Full,sarcastic,0.0,0.0,0.0,2,0
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Public,non-sarcastic,0.8533333333333334,0.9696969696969697,0.9078014184397163,66,75
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Public,ambiguous,0.6,0.23076923076923078,0.3333333333333333,13,5
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Public,sarcastic,0.0,0.0,0.0,1,0
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Private,non-sarcastic,0.8450704225352113,0.9090909090909091,0.8759124087591241,66,71
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Private,ambiguous,0.3333333333333333,0.23076923076923078,0.2727272727272727,13,9
+Jayden Farrell,Run 3,jayden_run3,Context TF-IDF + SVD + MLP,reproduced,Private,sarcastic,0.0,0.0,0.0,1,0
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Full,non-sarcastic,0.859375,0.8333333333333334,0.8461538461538461,132,128
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Full,ambiguous,0.3125,0.38461538461538464,0.3448275862068966,26,32
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Full,sarcastic,0.0,0.0,0.0,2,0
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Public,non-sarcastic,0.859375,0.8333333333333334,0.8461538461538461,66,64
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Public,ambiguous,0.3125,0.38461538461538464,0.3448275862068966,13,16
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Public,sarcastic,0.0,0.0,0.0,1,0
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Private,non-sarcastic,0.859375,0.8333333333333334,0.8461538461538461,66,64
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Private,ambiguous,0.3125,0.38461538461538464,0.3448275862068966,13,16
+Abdulhakim Abayu,Run 1,abdulhakim_run1,Reply TF-IDF + LR + probability adjustment,reproduced,Private,sarcastic,0.0,0.0,0.0,1,0
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Full,non-sarcastic,0.8258064516129032,0.9696969696969697,0.89198606271777,132,155
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Full,ambiguous,0.2,0.038461538461538464,0.06451612903225806,26,5
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Full,sarcastic,0.0,0.0,0.0,2,0
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Public,non-sarcastic,0.8311688311688312,0.9696969696969697,0.8951048951048951,66,77
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Public,ambiguous,0.3333333333333333,0.07692307692307693,0.125,13,3
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Public,sarcastic,0.0,0.0,0.0,1,0
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Private,non-sarcastic,0.8205128205128205,0.9696969696969697,0.8888888888888888,66,78
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Private,ambiguous,0.0,0.0,0.0,13,2
+Belhassen Khefacha,Run 1,belhassen_run1,Multilingual BERT CLS + MLP,reproduced,Private,sarcastic,0.0,0.0,0.0,1,0
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Full,non-sarcastic,0.8604651162790697,0.8409090909090909,0.8505747126436781,132,129
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Full,ambiguous,0.3,0.34615384615384615,0.32142857142857145,26,30
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Full,sarcastic,0.0,0.0,0.0,2,1
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Public,non-sarcastic,0.8656716417910447,0.8787878787878788,0.8721804511278195,66,67
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Public,ambiguous,0.38461538461538464,0.38461538461538464,0.38461538461538464,13,13
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Public,sarcastic,0.0,0.0,0.0,1,0
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Private,non-sarcastic,0.8548387096774194,0.803030303030303,0.828125,66,62
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Private,ambiguous,0.23529411764705882,0.3076923076923077,0.26666666666666666,13,17
+Belhassen Khefacha,Run 3,belhassen_run3,Context character TF-IDF + LR,reproduced,Private,sarcastic,0.0,0.0,0.0,1,1
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Full,non-sarcastic,0.825,1.0,0.9041095890410958,132,160
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Full,ambiguous,0.0,0.0,0.0,26,0
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Full,sarcastic,0.0,0.0,0.0,2,0
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Public,non-sarcastic,0.825,1.0,0.9041095890410958,66,80
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Public,ambiguous,0.0,0.0,0.0,13,0
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Public,sarcastic,0.0,0.0,0.0,1,0
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Private,non-sarcastic,0.825,1.0,0.9041095890410958,66,80
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Private,ambiguous,0.0,0.0,0.0,13,0
+Baseline,Majority,majority_baseline,Always predict majority class,computed_baseline,Private,sarcastic,0.0,0.0,0.0,1,0

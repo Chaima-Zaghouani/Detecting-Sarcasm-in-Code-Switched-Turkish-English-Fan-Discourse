@@ -1,0 +1,28 @@
+{
+    "experiment": "Phase 3 full-test zero-shot LLM evaluation",
+    "provider": "OpenAI",
+    "interface": "ChatGPT web interface",
+    "model_version": null,
+    "evaluation_method": "manual zero-shot",
+    "preparation_date_utc": "2026-12-05T15:04:25.557849+00:00",
+    "evaluation_date": null,
+    "test_samples": 160,
+    "batch_size": 10,
+    "number_of_batches": 16,
+    "random_seed": 42,
+    "input_columns": [
+        "id",
+        "parent_comment",
+        "reply"
+    ],
+    "labels": [
+        "non-sarcastic",
+        "ambiguous",
+        "sarcastic"
+    ],
+    "prompt_file": "zero_shot_prompt.txt",
+    "prompt_sha256": "f1c335378d28cd895b7a56e29c2f83e13d27af5b8d09b78c9c105c8336b591fb",
+    "ground_truth_loaded": false,
+    "paid_api_used": false,
+    "evaluation_status": "pending"
+}

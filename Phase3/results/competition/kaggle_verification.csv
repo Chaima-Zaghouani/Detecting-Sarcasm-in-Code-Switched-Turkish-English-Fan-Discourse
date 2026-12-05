@@ -1,0 +1,7 @@
+participant,split,best_reproduced_run,original_best_score,reproduced_best_score,absolute_difference,matches_reported_precision
+Jayden Farrell,public,Run 1,0.422811,0.4228113780723557,3.7807235570008757e-07,True
+Jayden Farrell,private,Run 1,0.466722,0.46672190002761665,9.997238337167147e-08,True
+Abdulhakim Abayu,public,Run 1,0.396994,0.3969938107869142,1.8921308581054674e-07,True
+Abdulhakim Abayu,private,Run 1,0.396994,0.3969938107869142,1.8921308581054674e-07,True
+Belhassen Khefacha,public,Run 3,0.418932,0.4189319452477347,5.475226533269151e-08,True
+Belhassen Khefacha,private,Run 3,0.364931,0.36493055555555554,4.4444444446956055e-07,True

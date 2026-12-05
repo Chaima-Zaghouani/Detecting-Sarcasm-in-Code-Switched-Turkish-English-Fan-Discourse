@@ -1,0 +1,7 @@
+split,class,count,percentage
+Train,non-sarcastic,528,82.5
+Train,ambiguous,106,16.56
+Train,sarcastic,6,0.94
+Test,non-sarcastic,132,82.5
+Test,ambiguous,26,16.25
+Test,sarcastic,2,1.25

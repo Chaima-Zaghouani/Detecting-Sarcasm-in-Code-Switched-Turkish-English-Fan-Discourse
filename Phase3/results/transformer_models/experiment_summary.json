@@ -1,0 +1,55 @@
+{
+    "experiment": "frozen_multilingual_transformers",
+    "device": "cpu",
+    "batch_size": 16,
+    "max_length": 128,
+    "cpu_threads": 8,
+    "encoders": {
+        "mbert": {
+            "model_name": "bert-base-multilingual-cased",
+            "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+            "embedding_dimension": 768,
+            "max_length": 128,
+            "pooling": "attention_masked_mean",
+            "input_format": "parent_reply_pair",
+            "frozen_encoder": true,
+            "parameter_count": 177853440,
+            "training_embedding_extraction_seconds": 24.354097399977036,
+            "test_embedding_extraction_seconds": 5.606759799993597
+        },
+        "xlmr": {
+            "model_name": "FacebookAI/xlm-roberta-base",
+            "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+            "embedding_dimension": 768,
+            "max_length": 128,
+            "pooling": "attention_masked_mean",
+            "input_format": "parent_reply_pair",
+            "frozen_encoder": true,
+            "parameter_count": 278043648,
+            "training_embedding_extraction_seconds": 24.27999449998606,
+            "test_embedding_extraction_seconds": 5.555644900072366
+        }
+    },
+    "total_candidates": 21,
+    "new_transformer_candidates": 12,
+    "selected_candidate": "reply_lr_v1",
+    "selection_metric": "mean_cv_macro_f1",
+    "validation": "same_original_only_grouped_folds",
+    "original_train_unchanged": true,
+    "original_test_unchanged": true,
+    "human_verification_completed": false,
+    "confidence_calibrated": false,
+    "deployed_latency_measured": false,
+    "test_evaluation": "retrospective",
+    "test_sarcastic_support": 2,
+    "limitations": [
+        "Synthetic labels are not independently verified",
+        "Only six original sarcastic training samples",
+        "Only two original sarcastic test samples",
+        "Frozen embeddings may not capture sarcasm adequately",
+        "Original test errors were examined previously",
+        "SVM requires probability calibration",
+        "Transformer classifier file size excludes encoder weights",
+        "Latency operations differ across model families"
+    ]
+}

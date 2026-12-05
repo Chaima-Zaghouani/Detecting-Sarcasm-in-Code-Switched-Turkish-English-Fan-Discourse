@@ -1,0 +1,8 @@
+{
+    "selected_version": "V1",
+    "selection_metric": "mean_cv_macro_f1",
+    "selected_before_test_evaluation": true,
+    "split_seed": 42,
+    "validation_samples": "original_only",
+    "synthetic_human_verified": false
+}

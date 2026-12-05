@@ -1,0 +1,20 @@
+{
+    "project": "SarcasmLens",
+    "total_samples": 800,
+    "training_samples": 640,
+    "testing_samples": 160,
+    "training_percentage": 80.0,
+    "testing_percentage": 20.0,
+    "target_column": "ground_truth",
+    "input_features": [
+        "platform",
+        "parent_comment",
+        "reply",
+        "language_mix"
+    ],
+    "training_classes": [
+        "ambiguous",
+        "non-sarcastic",
+        "sarcastic"
+    ]
+}

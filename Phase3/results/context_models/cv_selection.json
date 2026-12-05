@@ -1,0 +1,8 @@
+{
+    "selected_candidate": "reply_lr_v1",
+    "primary_metric": "mean_cv_macro_f1",
+    "secondary_metric": "pooled_oof_sarcastic_f1",
+    "selected_before_current_test_evaluation": true,
+    "validation": "original_only_grouped_folds",
+    "human_verification_completed": false
+}

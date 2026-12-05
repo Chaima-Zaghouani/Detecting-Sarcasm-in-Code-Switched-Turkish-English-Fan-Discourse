@@ -1,0 +1,16 @@
+{
+  "model": "v2",
+  "artifact_mib": 2.343632698059082,
+  "load_seconds": 1.0024136999854818,
+  "baseline_rss_mib": 83.8828125,
+  "loaded_rss_mib": 185.20703125,
+  "peak_sampled_rss_mib": 194.12109375,
+  "incremental_peak_rss_mib": 110.23828125,
+  "mean_ms": 3.635063,
+  "median_ms": 3.193,
+  "p95_ms": 5.226920000000004,
+  "samples": 100,
+  "measurements": 300,
+  "repeat_max_probability_difference": 0.0,
+  "repeat_parity": true
+}

@@ -1,0 +1,5 @@
+.stApp { background: #0f172a; }
+.block-container { max-width: 1150px; padding-top: 2.5rem; }
+[data-testid="stMetric"] { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; }
+h1 { letter-spacing: -0.04em; }
+[data-testid="stTextArea"] textarea { border-radius: 10px; }

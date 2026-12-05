@@ -1,0 +1,47 @@
+{
+    "experiment_status": "preliminary_synthetic_augmentation",
+    "original_train_samples": 640,
+    "original_test_samples": 160,
+    "synthetic_sarcastic_samples": 194,
+    "synthetic_ambiguous_samples": 94,
+    "total_synthetic_samples": 288,
+    "v1_distribution": {
+        "non-sarcastic": 528,
+        "ambiguous": 106,
+        "sarcastic": 6
+    },
+    "v2_distribution": {
+        "non-sarcastic": 528,
+        "ambiguous": 106,
+        "sarcastic": 200
+    },
+    "v3_distribution": {
+        "non-sarcastic": 528,
+        "ambiguous": 200,
+        "sarcastic": 200
+    },
+    "v1_training_samples": 640,
+    "v2_training_samples": 834,
+    "v3_training_samples": 928,
+    "synthetic_provenance_preserved": true,
+    "human_verification_completed": false,
+    "original_train_modified": false,
+    "original_test_modified": false,
+    "original_train_sha256": "e414f3e6a7a97df57e689e5100ba62bd62a213647e55201a725f5226d5a043d3",
+    "original_test_sha256": "b7b590b0536577df8130386d3374330485e843f8f3d37d4537d586237b76b8aa",
+    "synthetic_sarcastic_sha256": "b43a3cde89374ab536984caabc4b3df96d07c0a872035e20d324315fc4a60765",
+    "synthetic_ambiguous_sha256": "ac214147e76ea502f8de32bbe8492542dd8d42cdb7b1147015a99a1dc1a5434b",
+    "train_v2_sha256": "00bde1bbda0b76cb202b275b1abdfd2549b52ff82507e850710b0910733ce60f",
+    "train_v3_sha256": "2cc5d5d4b04202ef7051837dfa8dd6b326fc9c5a32bebc65f03693cd151e8490",
+    "allowed_model_features": [
+        "parent_comment",
+        "reply"
+    ],
+    "validation_policy": "Real-only grouped validation folds; synthetic samples restricted to training folds",
+    "limitations": [
+        "Synthetic labels are proposed, not human-verified",
+        "Synthetic language may contain generation artifacts",
+        "Original test set has been examined previously",
+        "Independent real-world evaluation is recommended"
+    ]
+}

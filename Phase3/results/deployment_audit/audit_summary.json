@@ -1,0 +1,20 @@
+{
+  "candidate": "hybrid_lr_v1_weight1",
+  "total_test_samples": 160,
+  "accepted_samples": 160,
+  "rejected_samples": 0,
+  "prediction_matches": 160,
+  "full_prediction_parity": true,
+  "correct_sarcastic": 1,
+  "correct_ambiguous": 3,
+  "input_checks_passed": 6,
+  "input_checks_total": 6,
+  "evaluation_type": "retrospective deployment parity; not independent validation",
+  "macro_f1": 0.5227419081511608,
+  "reference_macro_f1": 0.5227419081511608,
+  "macro_f1_matches": true,
+  "accuracy": 0.8125,
+  "warm_latency_count": 100,
+  "warm_latency_mean_ms": 4.6428020000000005,
+  "warm_latency_p95_ms": 4.90876
+}

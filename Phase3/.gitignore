@@ -1,0 +1,93 @@
+﻿# ============================================================
+# SarcasmLens - Phase3 Git Configuration
+# ============================================================
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Original datasets and annotations
+/data/*.csv
+/data/competition/
+/data/annotations/
+
+# Augmentation datasets
+# Keep Python scripts for reproducibility
+/data/augmentation/raw/
+/data/augmentation/candidates/
+/data/augmentation/processed/
+/data/augmentation/synthetic/
+/data/augmentation/verified/
+
+# Private competition materials
+/competition/notebooks/
+/competition/predictions/
+/competition/reproduced/
+
+# Original baseline materials
+/baselines/original/
+/baselines/notebooks/
+/baselines/reproduced/
+
+# Private LLM evaluation materials
+/baselines/llm/batches/
+/baselines/llm/responses/
+/baselines/llm/batch_manifest.csv
+
+# Private row-level experimental results
+/results/**/private/
+/results/competition/errors/
+/results/**/embedding_cache/
+/results/**/validation_fold_assignments.csv
+
+# Sensitive augmentation analysis
+/results/augmentation/*near_duplicates*.csv
+/results/augmentation/*subreddits*.csv
+
+# Exclude all intermediate trained models
+/models/*
+
+# Retain only the selected deployment model
+!/models/sarcasmlens_v2.joblib
+!/models/sarcasmlens_v2_metadata.json
+
+# Temporary files and archives
+*.log
+*.zip
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Deployment testing environment
+.venv_deploy/
+
+# GPU training environment
+.venv_gpu/
+
+# Intermediate experiment outputs
+/results/**/cv_summary_partial.csv
+
+# Local editor configuration
+.vscode/
+.idea/
+
+# Additional model checkpoints
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Local deployment logs
+/results/hosted_testing/private/

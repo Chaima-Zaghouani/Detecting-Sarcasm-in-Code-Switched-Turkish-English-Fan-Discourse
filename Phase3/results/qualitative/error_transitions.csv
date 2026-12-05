@@ -1,0 +1,82 @@
+model_id,model_name,actual,predicted,count,is_error
+jayden_run1,Jayden Run 1,non-sarcastic,non-sarcastic,131,False
+jayden_run1,Jayden Run 1,non-sarcastic,ambiguous,1,True
+jayden_run1,Jayden Run 1,non-sarcastic,sarcastic,0,True
+jayden_run1,Jayden Run 1,ambiguous,non-sarcastic,19,True
+jayden_run1,Jayden Run 1,ambiguous,ambiguous,7,False
+jayden_run1,Jayden Run 1,ambiguous,sarcastic,0,True
+jayden_run1,Jayden Run 1,sarcastic,non-sarcastic,2,True
+jayden_run1,Jayden Run 1,sarcastic,ambiguous,0,True
+jayden_run1,Jayden Run 1,sarcastic,sarcastic,0,False
+jayden_run2,Jayden Run 2,non-sarcastic,non-sarcastic,130,False
+jayden_run2,Jayden Run 2,non-sarcastic,ambiguous,2,True
+jayden_run2,Jayden Run 2,non-sarcastic,sarcastic,0,True
+jayden_run2,Jayden Run 2,ambiguous,non-sarcastic,19,True
+jayden_run2,Jayden Run 2,ambiguous,ambiguous,7,False
+jayden_run2,Jayden Run 2,ambiguous,sarcastic,0,True
+jayden_run2,Jayden Run 2,sarcastic,non-sarcastic,2,True
+jayden_run2,Jayden Run 2,sarcastic,ambiguous,0,True
+jayden_run2,Jayden Run 2,sarcastic,sarcastic,0,False
+jayden_run3,Jayden Run 3,non-sarcastic,non-sarcastic,124,False
+jayden_run3,Jayden Run 3,non-sarcastic,ambiguous,8,True
+jayden_run3,Jayden Run 3,non-sarcastic,sarcastic,0,True
+jayden_run3,Jayden Run 3,ambiguous,non-sarcastic,20,True
+jayden_run3,Jayden Run 3,ambiguous,ambiguous,6,False
+jayden_run3,Jayden Run 3,ambiguous,sarcastic,0,True
+jayden_run3,Jayden Run 3,sarcastic,non-sarcastic,2,True
+jayden_run3,Jayden Run 3,sarcastic,ambiguous,0,True
+jayden_run3,Jayden Run 3,sarcastic,sarcastic,0,False
+abdulhakim_run1,Abdulhakim Run 1,non-sarcastic,non-sarcastic,110,False
+abdulhakim_run1,Abdulhakim Run 1,non-sarcastic,ambiguous,22,True
+abdulhakim_run1,Abdulhakim Run 1,non-sarcastic,sarcastic,0,True
+abdulhakim_run1,Abdulhakim Run 1,ambiguous,non-sarcastic,16,True
+abdulhakim_run1,Abdulhakim Run 1,ambiguous,ambiguous,10,False
+abdulhakim_run1,Abdulhakim Run 1,ambiguous,sarcastic,0,True
+abdulhakim_run1,Abdulhakim Run 1,sarcastic,non-sarcastic,2,True
+abdulhakim_run1,Abdulhakim Run 1,sarcastic,ambiguous,0,True
+abdulhakim_run1,Abdulhakim Run 1,sarcastic,sarcastic,0,False
+belhassen_run1,Belhassen Run 1,non-sarcastic,non-sarcastic,128,False
+belhassen_run1,Belhassen Run 1,non-sarcastic,ambiguous,4,True
+belhassen_run1,Belhassen Run 1,non-sarcastic,sarcastic,0,True
+belhassen_run1,Belhassen Run 1,ambiguous,non-sarcastic,25,True
+belhassen_run1,Belhassen Run 1,ambiguous,ambiguous,1,False
+belhassen_run1,Belhassen Run 1,ambiguous,sarcastic,0,True
+belhassen_run1,Belhassen Run 1,sarcastic,non-sarcastic,2,True
+belhassen_run1,Belhassen Run 1,sarcastic,ambiguous,0,True
+belhassen_run1,Belhassen Run 1,sarcastic,sarcastic,0,False
+belhassen_run3,Belhassen Run 3,non-sarcastic,non-sarcastic,111,False
+belhassen_run3,Belhassen Run 3,non-sarcastic,ambiguous,21,True
+belhassen_run3,Belhassen Run 3,non-sarcastic,sarcastic,0,True
+belhassen_run3,Belhassen Run 3,ambiguous,non-sarcastic,16,True
+belhassen_run3,Belhassen Run 3,ambiguous,ambiguous,9,False
+belhassen_run3,Belhassen Run 3,ambiguous,sarcastic,1,True
+belhassen_run3,Belhassen Run 3,sarcastic,non-sarcastic,2,True
+belhassen_run3,Belhassen Run 3,sarcastic,ambiguous,0,True
+belhassen_run3,Belhassen Run 3,sarcastic,sarcastic,0,False
+phase2a_ml,Phase 2a ML,non-sarcastic,non-sarcastic,115,False
+phase2a_ml,Phase 2a ML,non-sarcastic,ambiguous,16,True
+phase2a_ml,Phase 2a ML,non-sarcastic,sarcastic,1,True
+phase2a_ml,Phase 2a ML,ambiguous,non-sarcastic,17,True
+phase2a_ml,Phase 2a ML,ambiguous,ambiguous,8,False
+phase2a_ml,Phase 2a ML,ambiguous,sarcastic,1,True
+phase2a_ml,Phase 2a ML,sarcastic,non-sarcastic,2,True
+phase2a_ml,Phase 2a ML,sarcastic,ambiguous,0,True
+phase2a_ml,Phase 2a ML,sarcastic,sarcastic,0,False
+chatgpt,ChatGPT,non-sarcastic,non-sarcastic,101,False
+chatgpt,ChatGPT,non-sarcastic,ambiguous,11,True
+chatgpt,ChatGPT,non-sarcastic,sarcastic,20,True
+chatgpt,ChatGPT,ambiguous,non-sarcastic,18,True
+chatgpt,ChatGPT,ambiguous,ambiguous,3,False
+chatgpt,ChatGPT,ambiguous,sarcastic,5,True
+chatgpt,ChatGPT,sarcastic,non-sarcastic,0,True
+chatgpt,ChatGPT,sarcastic,ambiguous,0,True
+chatgpt,ChatGPT,sarcastic,sarcastic,2,False
+majority_baseline,Majority baseline,non-sarcastic,non-sarcastic,132,False
+majority_baseline,Majority baseline,non-sarcastic,ambiguous,0,True
+majority_baseline,Majority baseline,non-sarcastic,sarcastic,0,True
+majority_baseline,Majority baseline,ambiguous,non-sarcastic,26,True
+majority_baseline,Majority baseline,ambiguous,ambiguous,0,False
+majority_baseline,Majority baseline,ambiguous,sarcastic,0,True
+majority_baseline,Majority baseline,sarcastic,non-sarcastic,2,True
+majority_baseline,Majority baseline,sarcastic,ambiguous,0,True
+majority_baseline,Majority baseline,sarcastic,sarcastic,0,False
