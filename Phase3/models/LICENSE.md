@@ -31,8 +31,8 @@ the trained model artifact.
 
 ## Documentation
 
-See ../docs/MODEL_CARD.md for model architecture, training,
-evaluation, intended use and limitations.
+See the [Model Card](../docs/MODEL_CARD.md) for model
+architecture, training, evaluation, intended use and limitations.
 
-See ../docs/CREDITS.md for attribution and third-party
-licensing information.
+See the [Credits and Licensing](../docs/CREDITS.md) for
+attribution and third-party licensing information.
