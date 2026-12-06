@@ -1,4 +1,3 @@
-
 # ============================================================
 # SarcasmLens - Phase3 Git Configuration
 # ============================================================
@@ -19,10 +18,19 @@ __pycache__/
 .env.*
 .streamlit/secrets.toml
 
+# ============================================================
 # Original datasets and annotations
+# ============================================================
+
+# Exclude other local dataset files
 /data/*.csv
 /data/competition/
 /data/annotations/
+
+# Public original competition dataset splits
+!/data/train.csv
+!/data/test.csv
+!/data/solution.csv
 
 # ============================================================
 # Augmentation datasets
@@ -141,23 +149,30 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-
+# ============================================================
 # Public augmentation datasets - V2 and V3
+# ============================================================
+
 !/data/augmentation/processed/train_v2.csv
 !/data/augmentation/processed/train_v3.csv
 !/data/augmentation/processed/augmentation_provenance.csv
 !/data/augmentation/synthetic/synthetic_sarcastic_194_revised.csv
 !/data/augmentation/synthetic/synthetic_ambiguous_94_revised.csv
 
-
+# ============================================================
 # Public augmentation dataset - V4
+# ============================================================
+
 !/data/augmentation/v4/processed/
 /data/augmentation/v4/processed/*
 !/data/augmentation/v4/processed/train_v4.csv
 !/data/augmentation/v4/processed/accepted_v4_adaptations.csv
 !/data/augmentation/v4/processed/v4_adaptation_provenance.csv
 
+# ============================================================
 # Public augmentation dataset - V5
+# ============================================================
+
 !/data/augmentation/v5/processed/
 /data/augmentation/v5/processed/*
 !/data/augmentation/v5/processed/train_v5.csv
