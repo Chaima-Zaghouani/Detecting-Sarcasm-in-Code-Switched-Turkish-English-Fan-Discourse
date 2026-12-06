@@ -17,7 +17,7 @@ py -3.12 -m venv .venv_deploy
 .\.venv_deploy\Scripts\python.exe -m streamlit run app.py
 ```
 
-On Linux/macOS, use `python3.12 -m venv .venv_deploy` and `.venv_deploy/bin/python` instead. Open http://localhost:8501 (or the address printed by Streamlit). If the port is occupied, append `--server.port 8502` to the launch command. Required files include `app.py`, `src/inference.py`, `src/sarcasm_features.py`, `src/app_utils.py`, `models/sarcasmlens_v2.joblib`, `models/sarcasmlens_v2_metadata.json`, `assets/style.css`, `.streamlit/config.toml` and `requirements.txt`. Use only trusted joblib artifacts. Public hosting URL: pending deployment.
+On Linux/macOS, use `python3.12 -m venv .venv_deploy` and `.venv_deploy/bin/python` instead. Open http://localhost:8501 (or the address printed by Streamlit). If the port is occupied, append `--server.port 8502` to the launch command. Required files include `app.py`, `src/inference.py`, `src/sarcasm_features.py`, `src/app_utils.py`, `models/sarcasmlens_v2.joblib`, `models/sarcasmlens_v2_metadata.json`, `assets/style.css`, `.streamlit/config.toml` and `requirements.txt`. Use only trusted joblib artifacts. Public hosting URL: [https://sarcasmlens.streamlit.app](https://sarcasmlens.streamlit.app). If the app is asleep, use the wake-up control and wait for loading.
 
 ## Using the detector
 
@@ -31,20 +31,18 @@ The parent comment provides context; the reply is the target of classification. 
 
 ## Example conversations
 
-These authored examples illustrate intended meanings, not verified human labels.
+| Button | Reference label | Observed prediction | Estimated confidence |
+|---|---|---|---:|
+| Non-sarcastic | non-sarcastic (illustrative) | non-sarcastic | 98.2% |
+| Ambiguous | ambiguous (illustrative) | ambiguous | 55.6% |
+| Sarcastic | sarcastic (selected historical test item) | sarcastic | 65.8% |
+| Challenging example | sarcastic (illustrative) | non-sarcastic | 99.9% |
 
-| Parent comment | Reply | Intended class | Previously observed local prediction |
-|---|---|---|---|
-| Yeni bölüm nasıldı? | Bence it was really good. | non-sarcastic | non-sarcastic |
-| Yeni transfer hakkında ne düşünüyorsun? | Interesting choice, bakalım. | ambiguous | non-sarcastic |
-| Takım yine kaybetti. | Harika, another perfect performance! | sarcastic | non-sarcastic |
-| Takım son sırada. | Tabii ki we are the best team ever /s | sarcastic | non-sarcastic |
-
-The first example is a success; the others demonstrate meaningful limitations. All three classes have also been predicted correctly on selected original test examples in local testing. Those examples are not reproduced here because redistribution permission remains unverified.
+Examples were selected after inspecting predictions, not sampled independently. The historical example contains strong language and sensitive accident-related content and is outside fan discourse. Without its parent context, the model predicts ambiguous (64.9%). All 30 newly authored sarcastic examples in the 60-example demonstration set were missed, as were 200 additional authored sarcastic combinations. These are illustrative stress tests, not human-verified generalization estimates.
 
 ## Other sections
 
-Dataset describes the original corpus and synthetic augmentation. Evaluation summarizes experimental performance. About explains the model and limitations. The interface may be updated before public deployment.
+Dataset describes the original corpus and synthetic augmentation. Evaluation summarizes experimental performance. About explains the model and limitations. Model Comparison summarizes candidate trade-offs.
 
 ## Troubleshooting
 
@@ -56,4 +54,4 @@ Dataset describes the original corpus and synthetic augmentation. Evaluation sum
 
 ## Responsible use
 
-Do not submit identifying, confidential or sensitive text. The application is not designed for consequential moderation or judgments about individuals. Original test accuracy was 81.25% and macro-F1 was 52.27% after retrospective model selection. Only two sarcastic test examples were available; ambiguous recall was 11.54%. Independent generalization and hosted latency remain unverified. See [Model Card](MODEL_CARD.md), [Dataset Card](DATASET_CARD.md) and [AI Statement](AI_STATEMENT.md).
+Do not submit identifying, confidential or sensitive text. The application is not designed for consequential moderation or judgments about individuals. Original test accuracy was 81.25% and macro-F1 was 52.27% after retrospective model selection. Only two sarcastic test examples were available; ambiguous recall was 11.54%. Independent generalization remains unverified. Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3). See [Model Card](MODEL_CARD.md), [Dataset Card](DATASET_CARD.md) and [AI Statement](AI_STATEMENT.md).

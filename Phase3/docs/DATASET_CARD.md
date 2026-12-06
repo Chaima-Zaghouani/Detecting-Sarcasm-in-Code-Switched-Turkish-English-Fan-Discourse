@@ -147,15 +147,17 @@ The existing test set was repeatedly examined during the experimental process. C
 
 The original training dataset contains only six sarcastic samples, limiting the ability of supervised classifiers to learn minority-class patterns.
 
-To investigate whether increasing minority-class representation could improve classification performance, two additional training dataset versions were developed during Phase 3.
+To investigate whether increasing minority-class representation could improve classification performance, four additional training dataset versions were developed during Phase 3.
 
 ### 5.2 Training Dataset Versions
 
-| Dataset version | Non-sarcastic | Ambiguous | Sarcastic | Total | Additional synthetic samples |
+| Dataset version | Non-sarcastic | Ambiguous | Sarcastic | Total | Additional Phase 3 samples |
 |---|---:|---:|---:|---:|---:|
 | V1 — Original training set | 528 | 106 | 6 | 640 | 0 |
 | V2 — Sarcastic augmentation | 528 | 106 | 200 | 834 | 194 |
 | V3 — Sarcastic and ambiguous augmentation | 528 | 200 | 200 | 928 | 288 |
+| V4 — V3 plus SARC adaptations | 528 | 200 | 248 | 976 | 336 |
+| V5 — V1 plus proposed sarcastic pairs | 528 | 106 | 96 | 730 | 90 |
 
 Dataset version names are distinct from SarcasmLens deployment model version names.
 
@@ -172,6 +174,8 @@ The Phase 3 augmentation process produced:
 These examples were AI-generated and AI-reviewed rather than collected from real social-media users. Independent human verification remains pending.
 
 Synthetic rows are explicitly marked `Synthetic` in the platform field, and separate provenance records document their generation and revision.
+
+V4 adds 48 AI-assisted bilingual adaptations of SARC source candidates to V3 (976 rows); source permissions and human label verification remain unresolved. V5 independently adds 90 proposed sarcastic pairs to V1 (730 rows): 30 user-provided bilingual replies and 60 AI-adapted replies, with user-reported source provenance not independently verified. These examples include everyday-domain conversations. Neither V4 nor V5 was used in the deployed model. The original test set remained unchanged. Additional counts across variants are not additive because V4 includes V3.
 
 ### 5.4 Augmentation Validation
 
@@ -372,7 +376,7 @@ For additional licensing information, see [Dataset License](../../Dataset/LICENS
 
 **Annotation:** Five independent human annotators and 4,000 individual annotations.
 
-**Experimental augmentation:** 288 additional AI-generated conversation pairs.
+**Experimental augmentation:** V2–V5 as described in Section 5; 288 initial AI-generated pairs plus separate V4 and V5 additions.
 
 **Selected deployment training dataset:** V1 — 640 original training samples, without additional Phase 3 synthetic augmentation.
 

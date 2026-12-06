@@ -1,9 +1,12 @@
-﻿# ============================================================
+﻿
+# ============================================================
 # SarcasmLens - Phase3 Git Configuration
 # ============================================================
 
 # Python environments and cache
 .venv/
+.venv_deploy/
+.venv_gpu/
 venv/
 __pycache__/
 *.pyc
@@ -21,13 +24,27 @@ __pycache__/
 /data/competition/
 /data/annotations/
 
+# ============================================================
 # Augmentation datasets
+# ============================================================
+
 # Keep Python scripts for reproducibility
 /data/augmentation/raw/
 /data/augmentation/candidates/
 /data/augmentation/processed/
 /data/augmentation/synthetic/
 /data/augmentation/verified/
+
+# Additional augmentation experiments
+/data/augmentation/v4/
+/data/augmentation/v5/
+
+# Individual demonstration inputs
+/data/demonstration/
+
+# ============================================================
+# Competition and baseline materials
+# ============================================================
 
 # Private competition materials
 /competition/notebooks/
@@ -44,15 +61,51 @@ __pycache__/
 /baselines/llm/responses/
 /baselines/llm/batch_manifest.csv
 
-# Private row-level experimental results
+# ============================================================
+# Private experimental results
+# ============================================================
+
 /results/**/private/
 /results/competition/errors/
 /results/**/embedding_cache/
 /results/**/validation_fold_assignments.csv
+/results/**/cv_summary_partial.csv
 
 # Sensitive augmentation analysis
 /results/augmentation/*near_duplicates*.csv
 /results/augmentation/*subreddits*.csv
+/results/augmentation_v4/rejected_candidates.csv
+
+# Individual demonstration predictions
+/results/demonstration/all_predictions.csv
+/results/demonstration/correct_ambiguous.csv
+/results/demonstration/correct_sarcastic.csv
+
+# Individual sarcastic demonstration candidates
+/results/final_demonstration/sarcastic_demo_candidates.csv
+/results/final_demonstration/successful_sarcastic_examples.csv
+/results/final_demonstration/validation.csv
+
+# Preliminary local LLM smoke tests
+/results/local_llm/smoke/
+
+# ============================================================
+# Hosted application testing
+# ============================================================
+
+# Preliminary testing evidence
+/results/hosted_testing/
+
+# Hosted benchmark diagnostics
+/results/hosted_benchmark/benchmark_error.*
+
+# Historical conversation screenshot
+# Retain locally for presentation evidence
+/results/hosted_benchmark/sarcastic.png
+
+# ============================================================
+# Trained models
+# ============================================================
 
 # Exclude all intermediate trained models
 /models/*
@@ -61,33 +114,29 @@ __pycache__/
 !/models/sarcasmlens_v2.joblib
 !/models/sarcasmlens_v2_metadata.json
 
-# Temporary files and archives
-*.log
-*.zip
-*.tmp
-*.bak
-
-# Operating system files
-.DS_Store
-Thumbs.db
-# Deployment testing environment
-.venv_deploy/
-
-# GPU training environment
-.venv_gpu/
-
-# Intermediate experiment outputs
-/results/**/cv_summary_partial.csv
-
-# Local editor configuration
-.vscode/
-.idea/
-
 # Additional model checkpoints
 *.safetensors
 *.ckpt
 *.pth
 *.pt
 
-# Local deployment logs
-/results/hosted_testing/private/
+# ============================================================
+# Temporary files and archives
+# ============================================================
+
+*.log
+*.zip
+*.tmp
+*.bak
+
+/train_finetuned_transformers.txt
+/train_hybrid_models.txt
+/train_transformer_fusion.txt
+
+# Local editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

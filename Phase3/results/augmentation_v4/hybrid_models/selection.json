@@ -1,0 +1,13 @@
+{
+  "best_hybrid": "hybrid_svm_v1_weight1",
+  "selection_metric": "mean_macro_f1",
+  "hybrid_configurations": 18,
+  "test_labels_used": false,
+  "synthetic_human_verified": false,
+  "linguistic_weight": 0.25,
+  "limitations": [
+    "Exploratory repeated CV selection",
+    "Lexicon cues are heuristic",
+    "Original test previously examined"
+  ]
+}

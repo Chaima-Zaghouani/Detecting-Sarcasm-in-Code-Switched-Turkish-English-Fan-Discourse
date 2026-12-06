@@ -1,0 +1,17 @@
+dataset,model,threshold,coverage,accepted,accepted_accuracy
+historical_test,original,0.0,1.0,160,0.8125
+historical_test,original,0.1,0.94375,151,0.8079470198675497
+historical_test,original,0.2,0.875,140,0.8214285714285714
+historical_test,original,0.3,0.7625,122,0.8360655737704918
+historical_test,adjusted,0.0,1.0,160,0.7375
+historical_test,adjusted,0.1,0.8625,138,0.7681159420289855
+historical_test,adjusted,0.2,0.74375,119,0.8319327731092437
+historical_test,adjusted,0.3,0.66875,107,0.8317757009345794
+illustrative_demo,original,0.0,1.0,60,0.03333333333333333
+illustrative_demo,original,0.1,0.9666666666666667,58,0.017241379310344827
+illustrative_demo,original,0.2,0.9333333333333333,56,0.0
+illustrative_demo,original,0.3,0.9166666666666666,55,0.0
+illustrative_demo,adjusted,0.0,1.0,60,0.06666666666666667
+illustrative_demo,adjusted,0.1,0.9666666666666667,58,0.05172413793103448
+illustrative_demo,adjusted,0.2,0.9166666666666666,55,0.03636363636363636
+illustrative_demo,adjusted,0.3,0.9,54,0.018518518518518517

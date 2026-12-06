@@ -1,0 +1,21 @@
+example,example_source,intended_label,prediction,probability,matches_intended_label,server_latency_ms,browser_response_ms,run,timestamp_utc
+Non-sarcastic,Selected illustrative example,non-sarcastic,non-sarcastic,0.982,True,11.59,239.76410005707294,1,2026-12-06T14:17:53.531709+00:00
+Non-sarcastic,Selected illustrative example,non-sarcastic,non-sarcastic,0.982,True,12.19,254.79459995403886,2,2026-12-06T14:17:54.523727+00:00
+Non-sarcastic,Selected illustrative example,non-sarcastic,non-sarcastic,0.982,True,12.42,341.2202000617981,3,2026-12-06T14:17:55.634934+00:00
+Non-sarcastic,Selected illustrative example,non-sarcastic,non-sarcastic,0.982,True,12.45,251.2288000434637,4,2026-12-06T14:17:56.634765+00:00
+Non-sarcastic,Selected illustrative example,non-sarcastic,non-sarcastic,0.982,True,11.16,359.0499000856653,5,2026-12-06T14:17:57.746448+00:00
+Ambiguous,Selected illustrative example,ambiguous,ambiguous,0.556,True,12.16,343.2865999639034,1,2026-12-06T14:17:58.893211+00:00
+Ambiguous,Selected illustrative example,ambiguous,ambiguous,0.556,True,12.47,219.1956000169739,2,2026-12-06T14:17:59.968801+00:00
+Ambiguous,Selected illustrative example,ambiguous,ambiguous,0.556,True,12.62,238.62130008637905,3,2026-12-06T14:18:00.936681+00:00
+Ambiguous,Selected illustrative example,ambiguous,ambiguous,0.556,True,12.55,306.9231000263244,4,2026-12-06T14:18:01.998064+00:00
+Ambiguous,Selected illustrative example,ambiguous,ambiguous,0.556,True,11.72,367.7031999686733,5,2026-12-06T14:18:03.120374+00:00
+Sarcastic,Selected historical test example,sarcastic,sarcastic,0.6579999999999999,True,19.02,245.58149999938905,1,2026-12-06T14:18:04.180715+00:00
+Sarcastic,Selected historical test example,sarcastic,sarcastic,0.6579999999999999,True,18.56,233.92949998378754,2,2026-12-06T14:18:05.169435+00:00
+Sarcastic,Selected historical test example,sarcastic,sarcastic,0.6579999999999999,True,18.62,230.36169994156808,3,2026-12-06T14:18:06.252363+00:00
+Sarcastic,Selected historical test example,sarcastic,sarcastic,0.6579999999999999,True,20.21,334.2765000415966,4,2026-12-06T14:18:07.328181+00:00
+Sarcastic,Selected historical test example,sarcastic,sarcastic,0.6579999999999999,True,18.78,362.1461000293493,5,2026-12-06T14:18:08.430241+00:00
+Challenging example,Selected illustrative failure case,sarcastic,non-sarcastic,0.9990000000000001,False,12.42,230.0716999452561,1,2026-12-06T14:18:09.563342+00:00
+Challenging example,Selected illustrative failure case,sarcastic,non-sarcastic,0.9990000000000001,False,12.22,239.25960005726665,2,2026-12-06T14:18:10.551929+00:00
+Challenging example,Selected illustrative failure case,sarcastic,non-sarcastic,0.9990000000000001,False,12.96,331.95459994021803,3,2026-12-06T14:18:11.755312+00:00
+Challenging example,Selected illustrative failure case,sarcastic,non-sarcastic,0.9990000000000001,False,11.86,343.7934999819845,4,2026-12-06T14:18:12.859250+00:00
+Challenging example,Selected illustrative failure case,sarcastic,non-sarcastic,0.9990000000000001,False,11.49,236.99550004675984,5,2026-12-06T14:18:13.833676+00:00

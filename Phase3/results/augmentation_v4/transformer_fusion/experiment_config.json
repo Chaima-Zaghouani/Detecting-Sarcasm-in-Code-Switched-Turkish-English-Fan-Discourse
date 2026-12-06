@@ -1,0 +1,12 @@
+{
+  "datasets": [
+    "V1",
+    "V3",
+    "V4"
+  ],
+  "human_verified_augmentation": false,
+  "semantic_weight": 1.0,
+  "pooling": "attention-masked mean then L2 normalization",
+  "checkpoint_selection": "existing validation-selected checkpoints; exploratory non-nested CV",
+  "test_access": false
+}

@@ -1,0 +1,9 @@
+{
+  "ambiguous_multiplier": 1.5,
+  "sarcastic_multiplier": 0.5,
+  "non_sarcastic_multiplier": 1,
+  "margin_threshold": 0.1,
+  "selection": "original training OOF; exploratory refit selection",
+  "confidence_calibrated": false,
+  "model_sha256": "5d7868b45dd96f72356119a04f9e605213ddaa66fa5120ad827c3f3b83b0a439"
+}

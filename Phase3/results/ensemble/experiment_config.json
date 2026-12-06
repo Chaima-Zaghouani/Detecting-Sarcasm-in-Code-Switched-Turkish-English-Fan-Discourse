@@ -1,0 +1,28 @@
+{
+  "dataset": "V1",
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "encoder_epochs": 5,
+  "weight_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "multiplier_grid": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "test_access": false,
+  "calibrated": false,
+  "retrospective_protocol": true,
+  "hashes": {
+    "data/train.csv": "e414f3e6a7a97df57e689e5100ba62bd62a213647e55201a725f5226d5a043d3",
+    "results/augmentation/training/validation_fold_assignments.csv": "f30e62e4083df29c76787ca15b3300796e0bd5a7ca7c5560236eab383ad8793e"
+  }
+}

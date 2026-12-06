@@ -1,0 +1,5 @@
+ground_truth,V1,V3,V4
+non-sarcastic,528,528,528
+ambiguous,106,200,200
+sarcastic,6,200,248
+Total,640,928,976

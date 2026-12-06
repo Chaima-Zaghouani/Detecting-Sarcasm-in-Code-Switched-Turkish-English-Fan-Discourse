@@ -6,7 +6,7 @@ ARI 510 project on sarcasm detection in Turkish–English code-switched online d
 
 SarcasmLens predicts non-sarcastic, ambiguous or sarcastic replies using an optional parent comment. The selected model is Hybrid Logistic Regression (V2), with 52.27% retrospective test Macro-F1, 81.25% accuracy, 3.64 ms controlled local CPU latency and a 2.34 MiB artifact. The model does not require a GPU or paid inference API. It is a research prototype, not a reliable moderation system.
 
-**Public application:** Pending deployment and verification.
+**Public application:** [Open SarcasmLens](https://sarcasmlens.streamlit.app) (verified December 6, 2026).
 
 For local installation, see the [user guide](Phase3/docs/USER_GUIDE.md) and [technical README](Phase3/README.md). From Phase3 with Python 3.12 and an activated environment, run `python -m pip install -r requirements.txt` and `python -m streamlit run app.py` after obtaining the authorized model artifact.
 
@@ -46,7 +46,7 @@ Each instance consists of:
 2. A **reply** serving as the target text for sarcasm annotation.
 3. Basic metadata, including the source platform, timestamp, and language-mixing category.
 
-The expanded dataset is available in [`Dataset/unlabeled_data.csv`](Dataset/unlabeled_data.csv).
+The existing repository contains (redistribution permission remains unresolved) [`Dataset/unlabeled_data.csv`](Dataset/unlabeled_data.csv).
 
 No sarcasm labels were assigned during data collection or dataset expansion. The expanded dataset has subsequently been annotated by five independent human annotators, with their responses stored separately.
 
@@ -103,7 +103,7 @@ Annotators independently:
 3. If **Ambiguous / Uncertain** is selected, identify the main reason for uncertainty.
 4. Complete the assigned examples without searching online for additional context.
 
-The annotation interface is hosted online for independent annotation:
+The historical annotation interface was hosted online for independent annotation (current availability unverified):
 
 **Annotation Interface:** https://detecting-sarcasm-in-code-switched.onrender.com
 
@@ -201,6 +201,10 @@ The project evaluated TF-IDF baselines, six reproduced competition runs, ChatGPT
 
 Five annotators produced 4,000 judgments. Fleiss' kappa was 0.1277; 599 examples had disagreement. The 640/160 train/test split contains only six/two sarcastic examples respectively. Phase 3 investigated 288 additional AI-generated training examples separately; the selected model uses only the original 640 training examples, which may include Phase 1 adaptations. The test set was repeatedly examined, so model selection and reported test performance are retrospective.
 
+V4 adds 48 AI-assisted bilingual adaptations of SARC source candidates to V3 (976 rows); source permissions and human label verification remain unresolved. V5 independently adds 90 proposed sarcastic pairs to V1 (730 rows): 30 user-provided bilingual replies and 60 AI-adapted replies, with user-reported source provenance not independently verified. These examples include everyday-domain conversations. Neither V4 nor V5 was used in the deployed model. The original test set remained unchanged. Additional counts across variants are not additive because V4 includes V3.
+
+Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3).
+
 ## Dataset Limitations
 
 The following limitations are relevant to the expanded dataset:
@@ -226,7 +230,7 @@ Phase3/         # Application, research scripts, results and documentation
 
 ## Current Status
 
-Dataset development, five-annotator labeling, agreement analysis, majority-vote labels, baseline reproduction, model training, evaluation and local application testing are complete. Public hosting, hosted latency, external user testing and release permission review remain pending.
+Dataset development, five-annotator labeling, agreement analysis, majority-vote labels, baseline reproduction, model training, evaluation and local application testing are complete. Public hosting and hosted latency measurement are complete. External user testing and release permission review remain pending.
 
 ## License
 
@@ -242,6 +246,6 @@ See [`Dataset/LICENSE.md`](Dataset/LICENSE.md) for complete licensing informatio
 
 **Course:** ARI 510 — Fall 2026  
 **Institution:** University of Michigan–Flint  
-**Student:** Chaima Zaghouani — chaimaza@umich.edu
+**Student:** Chaima Zaghouani
 
 **Project:** Detecting Sarcasm in Code-Switched Turkish–English Fan Discourse

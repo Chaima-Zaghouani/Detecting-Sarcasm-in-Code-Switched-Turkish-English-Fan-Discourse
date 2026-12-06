@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "v2": {
+      "ambiguous_multiplier": 1.5,
+      "sarcastic_multiplier": 0.5,
+      "selection_oof_macro_f1": 0.5046237154192451
+    },
+    "v3": {
+      "ambiguous_multiplier": 1.5,
+      "sarcastic_multiplier": 0.5,
+      "selection_oof_macro_f1": 0.5129643482068532
+    }
+  },
+  "selection": "exploratory training OOF optimization, not independent CV",
+  "oof_sha256": "4a62faf8c8b0abbc2960392b3c1a20d8deeb37157ec88231289b2bff6e98a3c8"
+}

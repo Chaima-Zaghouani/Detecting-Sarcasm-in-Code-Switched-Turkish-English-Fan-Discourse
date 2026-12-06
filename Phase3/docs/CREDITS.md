@@ -35,12 +35,16 @@ Additional sources explored during augmentation research include [CodeSwitch-Red
 
 The 288 AI-generated augmentation examples are documented separately and were not used to train the selected deployment model.
 
+V4 adds 48 AI-assisted bilingual adaptations of SARC source candidates to V3 (976 rows); source permissions and human label verification remain unresolved. V5 independently adds 90 proposed sarcastic pairs to V1 (730 rows): 30 user-provided bilingual replies and 60 AI-adapted replies, with user-reported source provenance not independently verified. These examples include everyday-domain conversations. Neither V4 nor V5 was used in the deployed model. The original test set remained unchanged. Additional counts across variants are not additive because V4 includes V3.
+
 ## 4. Pretrained model credits
 
 | Model | Source | Role |
 |---|---|---|
 | Multilingual BERT | [bert-base-multilingual-cased](https://huggingface.co/bert-base-multilingual-cased) | Frozen embeddings, fine-tuning and experimental feature fusion. |
 | XLM-RoBERTa | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) | Frozen embeddings and fine-tuning experiments. |
+
+| Qwen2.5-7B-Instruct | [Qwen](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | Local experimental LLM classifier and fusion |
 
 Relevant publications:
 
@@ -65,6 +69,7 @@ The selected SarcasmLens V2 model does not require either pretrained transformer
 | [Plotly](https://plotly.com/python/) | Interactive visualizations |
 | [Matplotlib](https://matplotlib.org/) | Research figures |
 | [threadpoolctl](https://github.com/joblib/threadpoolctl) | CPU benchmarking controls |
+| [Playwright](https://playwright.dev/python/) | Hosted browser benchmark |
 | [psutil](https://github.com/giampaolo/psutil) | Memory benchmarking |
 
 Each dependency retains its upstream license. See the pinned requirements files for the software versions used. Preserve required notices when redistributing third-party software.
@@ -77,7 +82,7 @@ OpenAI ChatGPT was used for development assistance, zero-shot baseline experimen
 
 A license for original project software has not been confirmed. This document provides attribution and does not itself grant a software license. Any future software license must cover only material the project author has authority to license.
 
-Before public deployment or repository publication:
+The application is already publicly hosted. The following permission checks remain outstanding and should be resolved before further publication:
 
 - Confirm permissions for participant-derived code and artifacts.
 - Verify the original dataset's source provenance and redistribution conditions.

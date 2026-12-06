@@ -8,7 +8,7 @@ SarcasmLens is a research prototype for three-class sarcasm classification in Tu
 
 ## Application
 
-**Public Streamlit application:** Pending deployment and verification.
+**Public Streamlit application:** [Open SarcasmLens](https://sarcasmlens.streamlit.app) (verified December 6, 2026).
 
 The local application provides conversation input, example conversations, predicted labels, estimated class probabilities, linguistic indicators and evaluation information. No paid API or GPU is required for inference. Probabilities are uncalibrated; linguistic indicators are not causal explanations. This is a research demonstration, not a reliable moderation or intent-detection system.
 
@@ -28,16 +28,14 @@ On Linux/macOS, activate with `source .venv_deploy/bin/activate` instead. Open h
 
 Enter an optional parent comment and a required reply, then select **Analyze conversation**. The Detector, Dataset, Evaluation, Model Comparison and About sections provide additional information. Avoid submitting identifying or sensitive information.
 
-Illustrative examples (intended interpretations, not guaranteed model outputs):
+| Button | Reference label | Observed prediction | Estimated confidence |
+|---|---|---|---:|
+| Non-sarcastic | non-sarcastic (illustrative) | non-sarcastic | 98.2% |
+| Ambiguous | ambiguous (illustrative) | ambiguous | 55.6% |
+| Sarcastic | sarcastic (selected historical test item) | sarcastic | 65.8% |
+| Challenging example | sarcastic (illustrative) | non-sarcastic | 99.9% |
 
-| Parent comment | Reply | Intended interpretation |
-|---|---|---|
-| Yeni bölüm nasıldı? | Bence it was really good. | Literal praise |
-| Yeni transfer hakkında ne düşünüyorsun? | Interesting choice, bakalım. | Ambiguous reaction |
-| Takım yine kaybetti. | Harika, another perfect performance! | Mock praise |
-| Takım son sırada. | Tabii ki we are the best team ever /s | Explicit irony |
-
-In local testing, the first example was correctly classified; the other three were predicted non-sarcastic. These failures illustrate the limitations of the prototype.
+Examples were selected after inspecting predictions, not sampled independently. The historical example contains strong language and sensitive accident-related content and is outside fan discourse. Without its parent context, the model predicts ambiguous (64.9%). All 30 newly authored sarcastic examples in the 60-example demonstration set were missed, as were 200 additional authored sarcastic combinations. These are illustrative stress tests, not human-verified generalization estimates.
 
 ## Dataset and annotation
 
@@ -92,6 +90,8 @@ The original ML baseline reproduced all 160 original predictions. The original 5
 | V1 original | 528 | 106 | 6 | 640 |
 | V2 augmented | 528 | 106 | 200 | 834 |
 | V3 augmented | 528 | 200 | 200 | 928 |
+| V4 augmented | 528 | 200 | 248 | 976 |
+| V5 augmented | 528 | 106 | 96 | 730 |
 
 The added 194 sarcastic and 94 ambiguous examples are **AI-generated synthetic text**, not collected human posts. Structural and similarity checks were performed; independent human verification remains pending. Dataset version names above are distinct from deployment model version names. The selected deployment model uses only original training data.
 
@@ -110,6 +110,33 @@ The added 194 sarcastic and 94 ambiguous examples are **AI-generated synthetic t
 | Fixed-five-epoch mBERT fusion LR (SarcasmLens V3) | 47.02% |
 
 The fixed-epoch experiment avoids selecting encoder checkpoints using the outer validation fold. It still reuses previously examined folds, so it is not independent confirmation. Synthetic augmentation did not consistently improve performance. The initial hybrid SVM finalist was selected by CV before test evaluation; its full-test Macro-F1 was 35.21%.
+
+V4 adds 48 AI-assisted bilingual adaptations of SARC source candidates to V3 (976 rows); source permissions and human label verification remain unresolved. V5 independently adds 90 proposed sarcastic pairs to V1 (730 rows): 30 user-provided bilingual replies and 60 AI-adapted replies, with user-reported source provenance not independently verified. These examples include everyday-domain conversations. Neither V4 nor V5 was used in the deployed model. The original test set remained unchanged. Additional counts across variants are not additive because V4 includes V3.
+
+## Additional exploratory experiments
+
+| Candidate / protocol | Mean grouped CV Macro-F1 |
+|---|---:|
+| V4 hybrid LR (weight 5) | 34.63% |
+| V5 hybrid LR (weight 1) | 38.86% |
+| V5 XLM-R fusion SVM | 45.58% |
+| Nested CV adjusted mBERT fusion | 50.36% |
+| Nested CV tuned ensemble | 49.50% |
+| Qwen context six-shot | 28.19% |
+| Qwen context three-shot | 27.86% |
+| Qwen reply zero-shot | 15.98% |
+| Qwen context zero-shot | 11.24% |
+
+The ensemble protocol uses three outer folds and two inner folds. It is retrospective because the original dataset and folds were previously examined. Qwen2.5-7B-Instruct was evaluated locally on the 640 original training examples using grouped-fold demonstrations where applicable, not on the historical test set. The requested revision was `a09a35458c702b33eeacc393d103063234e8bc28`; resolved revision was not recorded. Exploratory reuse of OOF predictions yielded 50.80% mean fold macro-F1 for context-zero LLM fusion versus 50.46% for adjusted hybrid scores alone; this is not independent nested evaluation. The small improvement and large inference cost did not justify deployment.
+
+| Final candidate | Historical test Macro-F1 | Accuracy |
+|---|---:|---:|
+| V2 original | 52.27% | 81.25% |
+| V2 adjusted | 51.38% | 73.75% |
+| V3 original | 49.21% | 77.50% |
+| V3 adjusted | 33.54% | 70.63% |
+
+The original V2 remains selected. See `results/augmentation_v4/`, `results/augmentation_v5/`, `results/ensemble/`, `results/local_llm/evaluation/`, `results/llm_fusion/` and `results/final_deployment/` (relative to Phase3).
 
 ## Selected architecture
 
@@ -211,7 +238,9 @@ These are key stages, not a complete fresh-run pipeline: participant predictions
 - [REPRODUCIBILITY](docs/REPRODUCIBILITY.md)
 - [CREDITS](docs/CREDITS.md)
 
-The local application and selected model have passed static loader, local inference and artifact integrity checks. Public hosting, external user testing and hosted latency measurements remain pending.
+The local application and selected model have passed static loader, local inference and artifact integrity checks. Public hosting and hosted latency measurement are complete; external user testing and permission review remain pending.
+
+Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3).
 
 ## Contributions, credits and responsible release
 

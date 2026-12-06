@@ -1,0 +1,79 @@
+{
+    "application": "SarcasmLens V2",
+    "url": "https://sarcasmlens.streamlit.app",
+    "hosting": "Streamlit Community Cloud",
+    "browser": "Chromium",
+    "browser_version": "159.0.8154.6",
+    "started_utc": "2026-12-06T14:17:44.100300+00:00",
+    "completed_utc": "2026-12-06T14:18:14.565834+00:00",
+    "warmup_runs": 3,
+    "runs_per_example": 5,
+    "total_recorded_runs": 20,
+    "server_latency": {
+        "count": 20,
+        "mean_ms": 13.873500000000002,
+        "median_ms": 12.434999999999999,
+        "std_ms": 3.103796105281063,
+        "min_ms": 11.16,
+        "max_ms": 20.21,
+        "p95_ms": 19.0795
+    },
+    "browser_response": {
+        "count": 20,
+        "mean_ms": 285.50788001157343,
+        "median_ms": 253.01169999875128,
+        "std_ms": 55.50687739961359,
+        "min_ms": 219.1956000169739,
+        "max_ms": 367.7031999686733,
+        "p95_ms": 362.4239550263155
+    },
+    "per_example": {
+        "Non-sarcastic": {
+            "count": 5,
+            "mean_ms": 11.962,
+            "median_ms": 12.19,
+            "std_ms": 0.5660123673560497,
+            "min_ms": 11.16,
+            "max_ms": 12.45,
+            "p95_ms": 12.443999999999999
+        },
+        "Ambiguous": {
+            "count": 5,
+            "mean_ms": 12.303999999999998,
+            "median_ms": 12.47,
+            "std_ms": 0.3707155243579635,
+            "min_ms": 11.72,
+            "max_ms": 12.62,
+            "p95_ms": 12.606
+        },
+        "Sarcastic": {
+            "count": 5,
+            "mean_ms": 19.038,
+            "median_ms": 18.78,
+            "std_ms": 0.6789108925330337,
+            "min_ms": 18.56,
+            "max_ms": 20.21,
+            "p95_ms": 19.972
+        },
+        "Challenging example": {
+            "count": 5,
+            "mean_ms": 12.190000000000001,
+            "median_ms": 12.22,
+            "std_ms": 0.5580322571321485,
+            "min_ms": 11.49,
+            "max_ms": 12.96,
+            "p95_ms": 12.852
+        }
+    },
+    "notes": [
+        "Warm-up measurements excluded.",
+        "Server latency extracted from the public UI.",
+        "Server latency excludes network, model loading and rendering.",
+        "Browser response measures click-to-metric-read time.",
+        "Browser response includes automation overhead.",
+        "Selected examples are not an independent test set.",
+        "The sarcastic example is a selected historical test sample.",
+        "Displayed probabilities are rounded and uncalibrated.",
+        "Repeated predictions measure latency, not generalization."
+    ]
+}

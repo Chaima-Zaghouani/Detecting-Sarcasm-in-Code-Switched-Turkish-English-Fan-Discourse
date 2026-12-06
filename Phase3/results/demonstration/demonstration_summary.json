@@ -1,0 +1,15 @@
+{
+  "model": "sarcasmlens_v2.joblib",
+  "total": 60,
+  "purpose": "Prediction-selected demonstrations, not independent evaluation",
+  "human_annotation_verified": false,
+  "retrained": false,
+  "prediction_distribution": {
+    "non-sarcastic": 58,
+    "ambiguous": 2
+  },
+  "matches_by_intended_label": {
+    "sarcastic": 0,
+    "ambiguous": 2
+  }
+}

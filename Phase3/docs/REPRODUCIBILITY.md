@@ -107,8 +107,42 @@ Benchmark protocol: one CPU thread, 100 original training inputs, ten warmups, t
 
 ## 6. Verify outputs and launch
 
-Check `results/competition/`, `results/annotations/`, `results/baselines/`, `results/llm/`, `results/fusion_fixed_epochs/`, `results/final_fusion_benchmark/`, `results/final_fusion_evaluation/` and `results/final_selection/`. Verify the V2 artifact checksum against `results/final_selection/selection_decision.json`, and retain the metadata. Expected deployment audit: 160/160 prediction parity and six of six input checks passed. Run the lightweight app using [User Guide](USER_GUIDE.md). Hosted performance and external user testing are separate pending checks.
+Check `results/competition/`, `results/annotations/`, `results/baselines/`, `results/llm/`, `results/fusion_fixed_epochs/`, `results/final_fusion_benchmark/`, `results/final_fusion_evaluation/` and `results/final_selection/`. Verify the V2 artifact checksum against `results/final_selection/selection_decision.json`, and retain the metadata. Expected deployment audit: 160/160 prediction parity and six of six input checks passed. Run the lightweight app using [User Guide](USER_GUIDE.md). Hosted performance was measured; external user testing remains pending.
 
 ## Reproduction limitations
 
 Commands reflect the recorded project workflow; not every script and prerequisite was independently inspected for this guide, and a complete clean-room run has not been performed. Inspect script configurations and missing-file errors before execution. Back up existing results and artifacts before rerunning training or batch preparation. Exact manual LLM outputs, source provenance, redistribution permissions and human verification must be preserved or resolved separately. See [AI Statement](AI_STATEMENT.md) for AI assistance and synthetic data disclosure.
+
+## 7. Additional experiments and hosted benchmark
+
+Use archived authorized V4/V5 inputs, original grouped folds and earlier checkpoints; the commands below record stages, not a verified clean-room pipeline. V4 source preparation requires the authorized SARC source and archived adaptation queue. V5 requires the archived 90-pair dataset and provenance. Back up results before rerunning.
+
+```powershell
+python src/prepare_v4_source_candidates.py
+python src/build_v4_dataset.py
+python src/train_hybrid_v4.py
+python src/train_finetuned_v4.py
+python src/train_transformer_fusion_v4.py
+python src/train_hybrid_v5.py
+python src/train_finetuned_v5.py
+python src/train_transformer_fusion_v5.py
+python src/train_ensemble.py
+python src/optimize_deployment.py
+python src/evaluate_local_llm.py
+python src/evaluate_llm_fusion.py
+python src/evaluate_final_deployment.py
+```
+
+Use compatible GPU dependencies for transformer and Qwen stages. Qwen requires substantial model storage (approximately 15 GB downloaded) and the archived configuration; resolved revision is unrecorded. Inspect script arguments before execution.
+
+For hosted benchmarking, use the deployment environment with Playwright installed separately:
+
+```powershell
+python -m pip install playwright==1.65.3
+python -m playwright install chromium
+python -u src/benchmark_hosted_app.py
+```
+
+Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3).
+
+Restricted inputs and row-level outputs are excluded from the new public staging; authorized access is required for full reproduction.

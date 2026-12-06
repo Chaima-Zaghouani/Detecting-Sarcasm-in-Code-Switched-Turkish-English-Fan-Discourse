@@ -1,0 +1,20 @@
+{
+    "original_training_samples": 640,
+    "v3_training_samples": 928,
+    "v4_training_samples": 976,
+    "source_candidates": 300,
+    "eligible_candidates": 48,
+    "accepted_candidates": 48,
+    "rejected_candidates": 0,
+    "class_distribution": {
+        "non-sarcastic": 528,
+        "ambiguous": 200,
+        "sarcastic": 248
+    },
+    "test_samples": 160,
+    "test_modified": false,
+    "new_adaptation_exact_overlap_checks": "passed",
+    "human_verification_completed": false,
+    "source_permissions_verified": false,
+    "experiment_status": "preliminary_ai_assisted_augmentation"
+}
