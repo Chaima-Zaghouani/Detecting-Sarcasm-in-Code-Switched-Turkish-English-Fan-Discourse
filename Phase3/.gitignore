@@ -1,4 +1,4 @@
-﻿
+
 # ============================================================
 # SarcasmLens - Phase3 Git Configuration
 # ============================================================
@@ -31,13 +31,13 @@ __pycache__/
 # Keep Python scripts for reproducibility
 /data/augmentation/raw/
 /data/augmentation/candidates/
-/data/augmentation/processed/
-/data/augmentation/synthetic/
+/data/augmentation/processed/*
+/data/augmentation/synthetic/*
 /data/augmentation/verified/
 
 # Additional augmentation experiments
-/data/augmentation/v4/
-/data/augmentation/v5/
+/data/augmentation/v4/*
+/data/augmentation/v5/*
 
 # Individual demonstration inputs
 /data/demonstration/
@@ -140,3 +140,29 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+
+# Public augmentation datasets - V2 and V3
+!/data/augmentation/processed/train_v2.csv
+!/data/augmentation/processed/train_v3.csv
+!/data/augmentation/processed/augmentation_provenance.csv
+!/data/augmentation/synthetic/synthetic_sarcastic_194_revised.csv
+!/data/augmentation/synthetic/synthetic_ambiguous_94_revised.csv
+
+
+# Public augmentation dataset - V4
+!/data/augmentation/v4/processed/
+/data/augmentation/v4/processed/*
+!/data/augmentation/v4/processed/train_v4.csv
+!/data/augmentation/v4/processed/accepted_v4_adaptations.csv
+!/data/augmentation/v4/processed/v4_adaptation_provenance.csv
+
+# Public augmentation dataset - V5
+!/data/augmentation/v5/processed/
+/data/augmentation/v5/processed/*
+!/data/augmentation/v5/processed/train_v5.csv
+!/data/augmentation/v5/processed/additional_sarcastic_90.csv
+
+!/data/augmentation/v5/provenance/
+/data/augmentation/v5/provenance/*
+!/data/augmentation/v5/provenance/augmentation_provenance.csv

@@ -1,0 +1,91 @@
+id,platform,parent_comment,reply,language_mix,ground_truth
+v5_001,Synthetic,"Harika, otobüs yine tam zamanında geldi, sadece kırk beş dakika rötarlı.","Yeah, kırk beş dakika gecikme de punctual schedule sayılır tabii.",Mixed,sarcastic
+v5_002,Synthetic,"Yağmur yağacağını hiç tahmin etmemiştim, şemsiyesiz çıkmak ne kadar akıllıca bir fikirdi.",Kara bulutlar obviously sadece dekorasyon içindi.,Mixed,sarcastic
+v5_003,Synthetic,"İnternet hızı uçuyor maşallah, bir sayfayı açmak için sadece on dakika bekledim.","Bence fiber altyapı değil pure nostalgia kullanıyorsun, dial-up vibes resmen.",Mixed,sarcastic
+v5_004,Synthetic,Alarmı beş tane kurunca kesin ilkinde uyanırım diye düşündüm.,"Solid plan gerçekten, öğlen ikide uyanmak da ayrı bir achievement sayılır.",Mixed,sarcastic
+v5_005,Synthetic,Pil %1 kalmışken uzun bir yola çıkmak tam benlik hareket.,"Nothing says adventure like navigasyonu tek çizgi şarjla kullanmak, bol şans.",Mixed,sarcastic
+v5_006,Synthetic,Pazartesi sabahı saat sekizde toplantı koymak kimin parlak fikriydi acaba?,"Kesin uyku düşmanı biri haftaya full energy başlamamızı istemiştir, what a genius idea.",Mixed,sarcastic
+v5_007,Synthetic,Diyete bugün kesin başlıyorum dedikten on dakika sonra önüme baklava geldi.,"Evren senin willpower seviyeni test ediyor işte, bir tepsiden no harm comes.",Mixed,sarcastic
+v5_008,Synthetic,"Kargo şirketi 'evde bulamadık' diye mesaj atmış, bütün gün kapının önünde bekledim oysa.","Görünmezlik pelerinini çıkarmayı unutmuşsun belli ki, totally your fault.",Mixed,sarcastic
+v5_009,Synthetic,Bilgisayar tam projeyi kaydedecekken kendi kendine güncelleme başlattı.,"Ne güzel işte, aynı işi iki kere yapıp iyice practice yapmış olursun, how thoughtful.",Mixed,sarcastic
+v5_010,Synthetic,Trafik o kadar akıcı ki bir kilometreyi sadece kırk dakikada geçebildim.,"Yürüyerek gitsen bu kadar scenery izleyemezdin, kıymetini bil.",Mixed,sarcastic
+v5_011,Synthetic,Yeni aldığım beyaz tişörte ilk giyişte kahve dökmeyi başardım.,"Tebrikler, artık tamamen sana özel custom tie-dye tasarım bir tişörtün var.",Mixed,sarcastic
+v5_012,Synthetic,Telefonu sessize alıp nereye koyduğumu unutmak benim en sevdiğim hobim.,"Evde ücretsiz scavenger hunt oynamak için bundan iyi bahane olamaz, enjoy the game.",Mixed,sarcastic
+v5_013,Synthetic,Sınavdan bir gece önce çalışmaya başlamak kesinlikle yeterli olur diye düşünüyorum.,"Tabii canım, bir dönemlik konuyu altı saate sığdırmak tam bir foolproof strategy.",Mixed,sarcastic
+v5_014,Synthetic,"Bütün hafta güneş açtı, tam hafta sonu piknik yapalım dedik fırtına çıktı.",Weather forecast zaten senin hafta sonu planlarını bozmak için programlanmış.,Mixed,sarcastic
+v5_015,Synthetic,"Şifremi unutmayayım diye çok kolay bir şey yaptım, şimdi onu da hatırlamıyorum.",Security level o kadar yüksek ki sen bile hesabına giremiyorsun.,Mixed,sarcastic
+v5_016,Synthetic,Uçağa binmeden hemen önce kapının değiştiğini öğrenmek kadar güzel bir şey yok.,"Havaalanı yönetimi senin daily step goal hedefini tamamlamanı istemiş belli ki, so considerate.",Mixed,sarcastic
+v5_017,Synthetic,Sadece ekmek almaya diye markete girip üç poşetle çıktım.,Gerçekten budgeting ve self-control konusunda masterclass vermişsin.,Mixed,sarcastic
+v5_018,Synthetic,Gece saat ikide kahve içip hemen uyumayı beklemek tam bana göre.,"Kafeinin uyku getirici etkisini keşfeden ilk insan olabilirsin, pure science.",Mixed,sarcastic
+v5_019,Synthetic,Müşteri hizmetlerine bağlanmak için sadece kırk dakikadır aynı müziği dinliyorum.,"Ne güzel işte, ücretsiz mini concert dinliyorsun, daha ne istiyorsun?",Mixed,sarcastic
+v5_020,Synthetic,Yeni aldığım kulaklığın tek tarafı ilk günden bozuldu.,"Artık bir kulağınla müziği, diğer kulağınla etrafı dinlersin, built-in transparency mode resmen.",Mixed,sarcastic
+v5_021,Synthetic,Bütün gün boş boş oturup akşam yatmaya yakın birden enerji patlaması yaşadım.,"Biyolojik saatin muhteşem çalışıyor, gece yarısı temizlik yapmak için peak productivity hours.",Mixed,sarcastic
+v5_022,Synthetic,"Yemeğin tuzunu biraz fazla kaçırmışım, deniz suyu gibi olmuş.","Bildiğin medical-grade electrolyte solution yapmışsın, çok düşüncelisin.",Mixed,sarcastic
+v5_023,Synthetic,Tam evden çıkacakken anahtarları içeride unuttuğumu fark ettim.,"Local economy'yi desteklemek için çilingirlere iş çıkarıyorsun, ne güzel.",Mixed,sarcastic
+v5_024,Synthetic,İndirim var diye hiç ihtiyacım olmayan üç tane şey aldım.,"Harika tasarruf yapmışsın, para harcayarak kâr etmek tam bir girl math.",Mixed,sarcastic
+v5_025,Synthetic,Yazıcı tam acil evrak basacağım zaman mürekkep bitti diye hata verdi.,"Yazıcılar acil durumları koklayarak anlar, bu onların main job description'ı.",Mixed,sarcastic
+v5_026,Synthetic,Spor salonuna yıllık üye oldum ama üç aydır kapısından bile geçmedim.,"Olsun, cüzdanındaki membership card bile kalori yakmana yardımcı oluyordur, great investment.",Mixed,sarcastic
+v5_027,Synthetic,Buzdolabını her açtığımda içinde yeni bir şey belirecek sanıyorum.,"Beş dakika sonra tekrar aç, belki o zamana kadar yeni yemekler magically spawn olur.",Mixed,sarcastic
+v5_028,Synthetic,E-postaya eklemem gereken dosyayı yine eklemeden göndermişim.,"Ofiste suspense yaratmak için harika bir yöntem, classic move.",Mixed,sarcastic
+v5_029,Synthetic,Kışın ortasında incecik ceketle dışarı çıkıp neden üşüdüğümü sorguluyorum.,Great outfit uğruna donmak küçük bir bedel tabii.,Mixed,sarcastic
+v5_030,Synthetic,Beş dakikalık işi iki saate yaymayı başardım bugün.,Time management konusunda masterclass vermeye başlamalısın bence.,Mixed,sarcastic
+v5_031,Synthetic,İki saat boyunca ne izleyeceğimize karar veremeyip sonunda hiçbir şey izlemeden uyuduk.,İki saat film afişlerine bakmak da peak cinema sayılır zaten.,Mixed,sarcastic
+v5_032,Synthetic,Arabaya benzin almayı unutup kırmızı ışıkta yolda kalmak harika bir his.,Arabanın pure optimism ile çalışıp çalışmadığını test etmek büyük cesaret.,Mixed,sarcastic
+v5_033,Synthetic,"Bir bölüm daha izleyip yatacağım dedim, sabah ezanı okunuyor.","Uyku zaten overrated, binge-watching çok daha sağlıklı tabii.",Mixed,sarcastic
+v5_034,Synthetic,Misafir gelmeden beş dakika önce evi toplamaya başlamak benim süper gücüm.,Her şeyi dolaba tıkmak da deep cleaning sayılır kesinlikle.,Mixed,sarcastic
+v5_035,Synthetic,Yeni telefon güncellemesinden sonra şarjım su gibi akıp gidiyor.,"Prize bağlı yaşamak harika bir feature, en azından telefonun kaybolmaz.",Mixed,sarcastic
+v5_036,Synthetic,Tarifteki malzemelerin yarısını koymadım ama yine de aynı tadı bekliyorum.,"Tabii canım, un koymadan kek yapmak da perfect results verir.",Mixed,sarcastic
+v5_037,Synthetic,"Bütün gün mesaj bekledim, tam duşa girdiğim saniye telefonum çaldı.",Evrenin comedic timing konusunda gerçekten kusursuz bir yeteneği var.,Mixed,sarcastic
+v5_038,Synthetic,Sırf kargo bedava olsun diye sepete yüz liralık gereksiz ürün ekledim.,On liralık shipping fee ödememek için yüz lira harcamak tam bir financial genius hareketi.,Mixed,sarcastic
+v5_039,Synthetic,Gözlüğümü her yerde aradım meğer kafamın üstündeymiş.,Private detective kariyerin için çok promising bir başlangıç olmuş.,Mixed,sarcastic
+v5_040,Synthetic,Toplantıda mikrofonumun açık olduğunu fark etmeden kendi kendime söylendim.,"Ekip arkadaşlarına dürüstlük dersi vermişsin işte, nothing promotes workplace transparency like a hot mic.",Mixed,sarcastic
+v5_041,Synthetic,Çayı demledim ama içmeyi unutup buz gibi soğuttum.,"Tebrikler, hiç uğraşmadan homemade iced tea üretmişsin.",Mixed,sarcastic
+v5_042,Synthetic,Altı ay önce aldığım kitabı hâlâ birinci sayfada tutuyorum.,Altı ay boyunca kapağa bakmak reading process'in en önemli aşaması zaten.,Mixed,sarcastic
+v5_043,Synthetic,Sınavda emin olmadığım doğru şıkkı silip yanlış olanı işaretledim.,Doğru cevabı silip yanlışını işaretlemek tam bir winning strategy.,Mixed,sarcastic
+v5_044,Synthetic,Yol tarifi açmama rağmen bildiğim yoldan gidip yine kayboldum.,"GPS zaten hiçbir şey bilmiyor, senin sense of direction kusursuz.",Mixed,sarcastic
+v5_045,Synthetic,Eski fotoğraflara bakayım derken yanlışlıkla üç yıl önceki bir gönderiyi beğendim.,"Stealth mission başarıyla tamamlandı, kimse o bildirimi fark etmemiştir.",Mixed,sarcastic
+v5_046,Synthetic,Oyunda tam bölümü geçecekken internet bağlantısı koptu.,Modem seni winning stress'inden korumak istemiş belli ki.,Mixed,sarcastic
+v5_047,Synthetic,Arabayı yıkattıktan tam on dakika sonra yağmur yağmaya başladı.,Kuraklık çeken bölgelerde car wash hizmeti vermeye başlamalısın bence.,Mixed,sarcastic
+v5_048,Synthetic,"Sabah erken kalkıp koşuya çıkacağım diye spor kıyafetlerimle uyudum, öğlen kalktım.","Rüyanda maraton koşmuşsundur, o da cardio goal'üne dahil tabii.",Mixed,sarcastic
+v5_049,Synthetic,"Şarj kablosunu prizde bırakıp telefonun dolmasını bekledim, meğer ucu telefona takılı değilmiş.",Wireless charging teknolojisini biraz yanlış anlamışsın galiba.,Mixed,sarcastic
+v5_050,Synthetic,Müzik dinlemek için kulaklığı taktım ama iki saat boyunca açmayı unutmuşum.,"Sessizliğin sesi gerçekten best playlist, daha iyisi yok.",Mixed,sarcastic
+v5_051,Synthetic,Alışveriş listesi hazırlayıp masanın üstünde bırakarak markete gittim.,Alışveriş listesini evde bırakmak tam advanced brain training.,Mixed,sarcastic
+v5_052,Synthetic,"Bütün gün başım ağrıdı, akşam su içmediğimi fark ettim.",İnsanların hayatta kalmak için water intake'e ihtiyacı olduğunu kim bilebilirdi ki?,Mixed,sarcastic
+v5_053,Synthetic,Yeni aldığım bitkiye çok iyi bakayım derken fazla sulayıp çürüttüm.,Bitkiye swimming lessons vermeye çalışman çok düşünceli bir hareketti.,Mixed,sarcastic
+v5_054,Synthetic,Çamaşır makinesini çalıştırdım ama içine deterjan koymayı unutmuşum.,Kıyafetlerine relaxing spa day yaşatmışsın işte.,Mixed,sarcastic
+v5_055,Synthetic,Çok önemli bir şeyi not aldım ama nereye yazdığımı bulamıyorum.,Kendi notlarını kendinden saklamakta tam bir secret agent olmuşsun.,Mixed,sarcastic
+v5_056,Synthetic,"Hava soğuk diye kombiyi sonuna kadar açtım, şimdi ev sauna gibi oldu.","Merak etme, heating bill gelince yeterince serinlersin.",Mixed,sarcastic
+v5_057,Synthetic,"Yarın çok işim var diye erken yatayım dedim, tavana bakarak üç saat geçirdim.",Tavanın boyasını incelemek gerçekten productive bir gece aktivitesi.,Mixed,sarcastic
+v5_058,Synthetic,Tost makinesine ekmeği koyup fişini takmayı unutmuşum.,Isıtılmamış ekmeği sıkıştırmak da artisanal cuisine sayılır tabii.,Mixed,sarcastic
+v5_059,Synthetic,Güneş gözlüğümü takıp odanın neden bu kadar karanlık olduğunu sorguladım.,Brilliant zekân odayı fazla aydınlatmış olmalı.,Mixed,sarcastic
+v5_060,Synthetic,Aynı şarkıyı üst üste elli kez dinleyip sonunda şarkıdan nefret ettim.,Bir şaheseri mahvetmek için perfect strategy bulmuşsun.,Mixed,sarcastic
+v5_061,Synthetic,Yarın kesin erken kalkacağım deyip gece üçe kadar belgesel izledim.,Penguin migration hakkında bilgi edinmek uykudan çok daha önemli tabii.,Mixed,sarcastic
+v5_062,Synthetic,İnternetten aldığım kıyafet fotoğraftakiyle hiç benzemiyor.,"Çok şaşırdım, online shopping fotoğrafları her zaman yüzde yüz gerçekçi olur oysa.",Mixed,sarcastic
+v5_063,Synthetic,"Kredi kartı ekstresini görünce kalbime iniyordu, meğer hepsini ben harcamışım.",Future you düşünsün dedin ama faturalar şimdi present you'ya kaldı.,Mixed,sarcastic
+v5_064,Synthetic,Süpermarket kasasında en hızlı ilerleyen sırayı seçtim ve tam önümdeki kişinin barkodu okunmadı.,Senin seçtiğin checkout lane'in durması artık fizik kanunu olmuş.,Mixed,sarcastic
+v5_065,Synthetic,"Ocakta yemek unutmuşum, mutfak duman altı oldu.",Smoke detector'ı test etmek için gerçekten innovative bir yöntem bulmuşsun.,Mixed,sarcastic
+v5_066,Synthetic,"Bütün hafta sonu dinleneceğim dedim, pazartesi sabahı her yerim ağrıyarak uyandım.",Yatakta sağa sola dönmek de Olympic sport sayılır zaten.,Mixed,sarcastic
+v5_067,Synthetic,"Telefonun depolama alanı doldu diye üç tane fotoğraf sildim, hâlâ yer yok diyor.",Üç tane screenshot silerek elli gigabayt yer açılmasını beklemek çok logical bir hareketti.,Mixed,sarcastic
+v5_068,Synthetic,"Arkadaşlarla buluşmaya beş dakika geç kalacağım dedim, kırk dakika sonra vardım.","Geç kalmadın, sadece kendi personal time zone'unda yaşıyorsun.",Mixed,sarcastic
+v5_069,Synthetic,Yeni aldığım bardağın etiketini sökeyim derken yarısı yapışık kaldı.,"O yapışkan izi bardağa rustic texture kazandırmış, hiç dokunma.",Mixed,sarcastic
+v5_070,Synthetic,"Bilgisayarda kırk tane sekme açtım, şimdi hangisinden müzik sesi geldiğini bulamıyorum.","Tarayıcın sana ücretsiz bir audio hide-and-seek oyunu sunmuş, tadını çıkar.",Mixed,sarcastic
+v5_071,Synthetic,"Çok acıktım diye iki kişilik yemek söyledim, yarısında tıkandım.",Miden yerine gözlerinle sipariş vermek brilliant strategy gerçekten.,Mixed,sarcastic
+v5_072,Synthetic,"Hava güneşli diye arabayı yıkattım, akşamına kuşlar hedef tahtası yapmış.","Kuşlara clean canvas hazırlamışsın, ne kadar düşüncelisin.",Mixed,sarcastic
+v5_073,Synthetic,"Kışlıkları kaldırıp yazlıkları çıkardım, ertesi gün kar yağdı.",Hava durumunun senin wardrobe schedule'ına uymaması büyük saygısızlık.,Mixed,sarcastic
+v5_074,Synthetic,"Kulaklığın kablosunu cebime düzgünce koydum, çıkardığımda kördüğüm olmuştu.",Cebinde bütün gün düğüm atan tiny sailor yaşıyor olmalı.,Mixed,sarcastic
+v5_075,Synthetic,Tam uykuya dalacakken aklıma beş yıl önce yaptığım saçma bir şey geldi.,Beynin yine gece mesaisinde embarrassment highlight reel açmış.,Mixed,sarcastic
+v5_076,Synthetic,"Kediye pahalı bir yatak aldım, gidip kutusunun içinde uyuyor.","Karton kutunun architectural luxury'sini anlamaman senin hatan, kedi zevk sahibiymiş.",Mixed,sarcastic
+v5_077,Synthetic,Restoranda garsona 'afiyet olsun' deyince ben de 'size de' dedim.,Garsonla aranızdaki bu bonding moment gerçekten göz yaşartıcı.,Mixed,sarcastic
+v5_078,Synthetic,Bütün hafta boyunca 'bu hafta sonu kesin evi temizleyeceğim' dedim ve yine yataktan çıkmadım.,"Mental cleaning de önemli bir adım tabii, yataktan kalkmana gerek yok.",Mixed,sarcastic
+v5_079,Synthetic,Yeni aldığım beyaz ayakkabıyla tam çamurun içine bastım.,"Plain white sneakers zaten çok sıkıcıydı, çamur biraz karakter katmış.",Mixed,sarcastic
+v5_080,Synthetic,"Sosyal medyada sadece beş dakika gezinip çıkacağım dedim, iki saat geçmiş.","Endless scrolling yaparak time travel'ı icat etmişsin haberimiz yok, tebrikler.",Mixed,sarcastic
+v5_081,Synthetic,Yemeğin altını kısmayı unutup dibini tutturdum.,Yanık ve isli aroma high-end cuisine'de çok moda zaten.,Mixed,sarcastic
+v5_082,Synthetic,Telefonun ekran koruyucusunu takarken tam ortasında kocaman bir hava kabarcığı kaldı.,O hava kabarcığı sayesinde built-in 3D screen özelliğin olmuş.,Mixed,sarcastic
+v5_083,Synthetic,Bütün gün hiç yorulmadım deyip koltuğa oturduğum an uyuyakaldım.,Enerjin o kadar yüksekmiş ki vücudun otomatik sleep mode'a geçmiş.,Mixed,sarcastic
+v5_084,Synthetic,"Gittiğim kafede şifreyi sordum, 'önce bir şey sipariş etmeniz lazım' dediler.",Bir kahve almadan free Wi-Fi vermemeleri ne büyük saygısızlık.,Mixed,sarcastic
+v5_085,Synthetic,Sabah kahvesini içmeden kimseyle konuşamıyorum.,Kahve içtikten sonra da tam bir ray of sunshine oluyorsun zaten.,Mixed,sarcastic
+v5_086,Synthetic,Aylardır beklediğim filmin sonunu internette yanlışlıkla okudum.,"Spoiler sayesinde bilet parasından tasarruf etmiş oldun, daha ne olsun?",Mixed,sarcastic
+v5_087,Synthetic,"Hava durumuna güvenip kalın mont giydim, öğlen güneş açtı piştim.","Kış ortasında free sauna experience yaşamışsın, şikayet etme.",Mixed,sarcastic
+v5_088,Synthetic,Çok önemli bir toplantıdan beş dakika önce gömleğime yemek damlattım.,Webcam açını sadece boynundan yukarısını gösterecek şekilde ayarlamak için great excuse.,Mixed,sarcastic
+v5_089,Synthetic,"Bilgisayarı yeniden başlatınca düzelir dedim, şimdi hiç açılmıyor.","Problem solved, bilgisayar açılmadığına göre artık hata da vermez.",Mixed,sarcastic
+v5_090,Synthetic,"Tatilde erken kalkıp gün doğumunu izleyecektim, öğlen ikide uyandım.","Sunrise her gün oluyor zaten, pek bir şey kaçırmamışsın.",Mixed,sarcastic

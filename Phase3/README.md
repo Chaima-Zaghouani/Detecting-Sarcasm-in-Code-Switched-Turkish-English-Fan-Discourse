@@ -249,3 +249,15 @@ This is a solo ARI 510 project by Chaima Zaghouani. Credit is due to the five an
 Project-created annotations and metadata are described under CC BY 4.0 in the existing dataset license; this does not relicense third-party Reddit or YouTube text. Code licensing and model redistribution permissions require confirmation before public release. Do not publish raw restricted data, individual annotations, participant submissions, private predictions or unreviewed model artifacts. TF-IDF vocabularies can retain fragments of training text. A separate minimal deployment repository is recommended after permission review. Existing tracked files and Git history must also be reviewed; `.gitignore` alone does not remove them.
 
 Repository: https://github.com/Chaima-Zaghouani/Detecting-Sarcasm-in-Code-Switched-Turkish-English-Fan-Discourse
+
+## Augmentation Dataset Access
+
+The training datasets V1-V5, augmentation methodology,
+class distributions, provenance records and verification
+limitations are documented in the
+[Augmentation Dataset README](data/augmentation/README.md).
+
+The additional datasets are provided for research
+reproducibility. The selected deployment model uses
+the original 640 training samples without additional
+Phase 3 augmentation.
