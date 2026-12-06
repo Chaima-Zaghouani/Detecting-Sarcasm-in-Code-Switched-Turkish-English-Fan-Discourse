@@ -4,13 +4,42 @@ ARI 510 project on sarcasm detection in Turkish–English code-switched online d
 
 ## SarcasmLens — Final application
 
-SarcasmLens predicts non-sarcastic, ambiguous or sarcastic replies using an optional parent comment. The selected model is Hybrid Logistic Regression (V2), with 52.27% retrospective test Macro-F1, 81.25% accuracy, 3.64 ms controlled local CPU latency and a 2.34 MiB artifact. The model does not require a GPU or paid inference API. It is a research prototype, not a reliable moderation system.
+SarcasmLens predicts **non-sarcastic**, **ambiguous**, or **sarcastic** replies using an optional parent comment. The selected model is Hybrid Logistic Regression (V2), achieving **52.27% retrospective test Macro-F1** and **81.25% accuracy**, with a model size of **2.34 MiB**. Mean inference latency is **3.64 ms** in a controlled local CPU benchmark and **13.87 ms** on the deployed server (20 timed requests).
 
-**Public application:** [Open SarcasmLens](https://sarcasmlens.streamlit.app) (verified December 6, 2026).
+No GPU or paid inference API is required. SarcasmLens is a research and educational prototype, not a reliable automated moderation system or a tool for high-stakes decisions about individuals.
 
-For local installation, see the [user guide](Phase3/docs/USER_GUIDE.md) and [technical README](Phase3/README.md). From Phase3 with Python 3.12 and an activated environment, run `python -m pip install -r requirements.txt` and `python -m streamlit run app.py` after obtaining the authorized model artifact.
+**Content warning:** The dataset and example conversations may contain offensive language or sensitive topics. Confidence scores are uncalibrated model probabilities, not guarantees of correctness.
 
-Documentation: [Dataset card](Phase3/docs/DATASET_CARD.md) · [Model card](Phase3/docs/MODEL_CARD.md) · [Reproducibility](Phase3/docs/REPRODUCIBILITY.md) · [AI statement](Phase3/docs/AI_STATEMENT.md) · [Credits](Phase3/docs/CREDITS.md).
+### Main resources
+
+- [Live application](https://sarcasmlens.streamlit.app/) (verified December 6, 2026)
+- [Kaggle competition leaderboard](https://www.kaggle.com/competitions/turkish-english-code-switched-sarcasm-detection/leaderboard)
+- [User guide](Phase3/docs/USER_GUIDE.md)
+- [Phase 3 technical README](Phase3/README.md)
+- [Dataset card](Phase3/docs/DATASET_CARD.md) and [Model card](Phase3/docs/MODEL_CARD.md)
+- [Reproducibility guide](Phase3/docs/REPRODUCIBILITY.md)
+- [AI usage statement](Phase3/docs/AI_STATEMENT.md) and [Credits](Phase3/docs/CREDITS.md)
+- [Augmentation datasets and provenance](Phase3/data/augmentation/README.md)
+
+## Quick Start
+
+### Option 1 — Use the public application
+
+Open [SarcasmLens](https://sarcasmlens.streamlit.app/). No installation is required. Enter an optional parent comment and a Turkish–English code-switched reply, or select a predefined example, then click **Analyze conversation**. The application returns a readable label, confidence, class probabilities and inference time. See the [User Guide](Phase3/docs/USER_GUIDE.md) for interpretation and troubleshooting.
+
+### Option 2 — Run locally
+
+Requirements: Git and Python 3.12. The following commands use Windows PowerShell and assume the authorized trained model and its metadata are present in `Phase3/models/`. See the [technical README](Phase3/README.md) for artifact requirements if they are missing.
+
+```powershell
+git clone https://github.com/Chaima-Zaghouani/Detecting-Sarcasm-in-Code-Switched-Turkish-English-Fan-Discourse.git
+cd Detecting-Sarcasm-in-Code-Switched-Turkish-English-Fan-Discourse/Phase3
+py -3.12 -m venv .venv_deploy
+.\.venv_deploy\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv_deploy\Scripts\python.exe -m streamlit run app.py
+```
+
+Open http://localhost:8501 in your browser. Package versions are pinned in `Phase3/requirements.txt`. No model retraining is needed for inference when the required artifacts are available.
 
 Existing raw data and annotation records require redistribution review; their presence in Git does not establish permission to publish them. The annotation interface link below is historical and its current availability has not been verified.
 
@@ -203,7 +232,7 @@ Five annotators produced 4,000 judgments. Fleiss' kappa was 0.1277; 599 examples
 
 V4 adds 48 AI-assisted bilingual adaptations of SARC source candidates to V3 (976 rows); source permissions and human label verification remain unresolved. V5 independently adds 90 proposed sarcastic pairs to V1 (730 rows): 30 user-provided bilingual replies and 60 AI-adapted replies, with user-reported source provenance not independently verified. These examples include everyday-domain conversations. Neither V4 nor V5 was used in the deployed model. The original test set remained unchanged. Additional counts across variants are not additive because V4 includes V3.
 
-Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3).
+Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See [hosted benchmark results](Phase3/results/hosted_benchmark/).
 
 ## Dataset Limitations
 
@@ -216,7 +245,7 @@ The following limitations are relevant to the expanded dataset:
 - Comment lengths vary considerably.
 - Linguistic naturalness and annotation ambiguity require human review.
 
-These limitations will be considered when interpreting annotation agreement and model performance.
+These limitations should be considered when interpreting annotation agreement and model performance.
 
 ## Repository Structure
 
