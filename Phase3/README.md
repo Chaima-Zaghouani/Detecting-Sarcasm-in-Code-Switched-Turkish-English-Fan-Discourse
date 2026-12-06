@@ -14,17 +14,35 @@ The local application provides conversation input, example conversations, predic
 
 ### Quick start
 
-From the repository root, using Python 3.12:
+Requirements: Git and Python 3.12.
+
+From the repository root, using Windows PowerShell:
 
 ```powershell
 cd Phase3
-python -m venv .venv_deploy
-.\.venv_deploy\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
+py -3.12 -m venv .venv_deploy
+.\.venv_deploy\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv_deploy\Scripts\python.exe -m streamlit run app.py --server.port 8501
 ```
 
-On Linux/macOS, activate with `source .venv_deploy/bin/activate` instead. Open http://localhost:8501. The model artifact `models/sarcasmlens_v2.joblib` and its metadata must be available. Use only trusted model artifacts; joblib deserialization is unsafe for untrusted files.
+On Linux/macOS, use the following equivalent commands (not independently tested):
+
+```bash
+cd Phase3
+python3.12 -m venv .venv_deploy
+./.venv_deploy/bin/python -m pip install -r requirements.txt
+./.venv_deploy/bin/python -m streamlit run app.py --server.port 8501
+```
+
+Once Streamlit has started successfully, open `http://localhost:8501` in your browser. Keep the terminal running while using the application.
+
+The localhost address is only accessible on the computer running Streamlit. If the local server is stopped, the address will not work.
+
+The model artifact `models/sarcasmlens_v2.joblib` and its metadata must be available. Use only trusted model artifacts; joblib deserialization is unsafe for untrusted files.
+
+Package versions are pinned in `requirements.txt`. No model retraining is required for inference when the required artifacts are available.
+
+For immediate access without local installation, use the [public SarcasmLens application](https://sarcasmlens.streamlit.app/).
 
 Enter an optional parent comment and a required reply, then select **Analyze conversation**. The Detector, Dataset, Evaluation, Model Comparison and About sections provide additional information. Avoid submitting identifying or sensitive information.
 
