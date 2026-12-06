@@ -1,54 +1,35 @@
-# AI Usage Statement
+# Generative AI Use Statement
 
-**Project:** Detecting Sarcasm in Code-Switched Turkish–English Fan Discourse  
-**Application:** SarcasmLens  
-**Course:** ARI 510, University of Michigan–Flint  
-**Student:** Chaima Zaghouani
+**Project:** SarcasmLens — Detecting Sarcasm in Code-Switched Turkish–English Fan Discourse  
+**Student:** Chaima Zaghouani  
+**Course:** ARI 510 — Fall 2026  
+**Institution:** University of Michigan–Flint  
+**Assignment:** Phase 3 — From Leaderboard to Usable System  
+**Generative AI Tool Used:** ChatGPT (OpenAI)
 
-## 1. AI tools used
+## Generative AI Usage
 
-OpenAI ChatGPT was used through its web interface as an assistant during project development and as a zero-shot classification baseline. No paid inference API is required by the application. The exact ChatGPT model version and dates for the baseline experiment should be confirmed from the original experiment records; they are not asserted here.
+| Phase | Used AI? | How (mode + what I asked) | How I checked / corrected / overrode it |
+|---|---|---|---|
+| Planning & Understanding | Yes | **Information, Creation, Advice / Feedback:** I used ChatGPT to understand the Phase 3 assignment requirements, organize the project workflow, identify suitable machine learning and deep learning approaches, investigate class imbalance strategies, and plan the application development and deployment. I also requested explanations of evaluation metrics, model architectures, feature extraction, and validation strategies. | I compared the suggested workflow with the instructor's assignment requirements. I selected the experiments, evaluation methods, and deployment approach based on the project objectives, available computational resources, and practical constraints. |
+| Coding and Debugging | Yes | **Creation, Information, Advice / Feedback:** I used ChatGPT to generate, revise, explain, and debug Python scripts for dataset processing, competition reproduction, baseline evaluation, data augmentation, model training, feature extraction, model comparison, latency benchmarking, and Streamlit application development. I also requested assistance with Python environments, dependencies, GPU configuration, GitHub integration, and deployment errors. | I executed the scripts locally, inspected terminal outputs, checked generated files, and compared reproduced competition results against available leaderboard scores. I tested model loading, inference, input validation, and application functionality. When errors occurred, I provided the corresponding error messages, requested corrections, and reran the scripts. I also tested the publicly deployed application and measured its inference latency. |
+| Analysis & Interpretation | Yes | **Creation, Information, Advice / Feedback:** I used ChatGPT to assist with interpreting evaluation metrics, confusion matrices, annotation disagreement, classification errors, class imbalance, augmentation experiments, and model-selection trade-offs. ChatGPT was also evaluated as a zero-shot classification baseline on the complete 160-example test set. Additionally, it assisted in generating synthetic training examples, adapting bilingual replies, and developing qualitative error-analysis categories. | I calculated quantitative results using executable Python scripts and official ground-truth labels rather than relying on AI-generated numerical claims. I compared models using Macro-F1, accuracy, class-level performance, inference latency, and model size. I preserved the original test set and documented the retrospective nature of model selection. Synthetic and AI-assisted examples were documented separately, including outstanding human verification and source-provenance limitations. AI-assisted qualitative interpretations were not treated as independently human-verified findings. The final deployed model was trained using the original 640 training examples without additional Phase 3 augmentation. |
+| Report Writing, Formatting, Editing | Yes | **Creation, Information, Advice / Feedback:** I used ChatGPT to draft, revise, organize, and proofread the project README, dataset card, model card, user guide, reproducibility documentation, application content, presentation slides, and presentation speech. I also requested feedback on scientific transparency, technical documentation, repository organization, and alignment with the instructor's requirements. | I reviewed and revised the generated documentation, compared reported numerical values with experimental outputs, checked repository updates, and tested the application. I retained disclosures concerning class imbalance, annotation disagreement, synthetic data, retrospective evaluation, model confidence, generalization limitations, and outstanding data redistribution permissions. |
 
-## 2. Scope of AI assistance
+## Additional Disclosure
 
-| Activity | AI contribution |
-|---|---|
-| Software development | Assistance drafting, revising and debugging Python scripts for data processing, model training, evaluation, benchmarking and the Streamlit interface. |
-| Experimental design | Suggestions for candidate architectures, augmentation strategies, evaluation metrics and model comparison. |
-| Zero-shot baseline | Classification of 160 test conversations in 16 batches of 10 using a consistent prompt. These predictions were evaluated separately from trained classifiers. |
-| Synthetic augmentation | Generation and AI-assisted revision of 194 sarcastic and 94 ambiguous examples. These are synthetic examples, not verified human-authored social-media comments. |
-| Qualitative analysis | Assistance proposing error categories for 43 selected test examples. The AI-assisted interpretations remain pending human verification. |
-| Documentation | Assistance with drafting, organization and formatting. |
+Generative AI was used throughout Phase 3 as an assistant for project planning, software development, debugging, experimental analysis, and technical documentation. It was also used directly in the zero-shot baseline experiment and in the preparation of additional synthetic and AI-assisted training examples.
 
-## 3. Synthetic data and evaluation integrity
+The reported quantitative results were obtained through executed training, evaluation, and benchmarking scripts. Reproduced competition results are explicitly identified as reproductions rather than original participant submission files.
 
-The original dataset contains 800 examples, divided into 640 training and 160 test examples. Synthetic augmentation was investigated separately using training variants of 834, 928, 976 and 730 examples. The original test set was not augmented. Structural and overlap checks were performed, but independent human validation of synthetic labels remains pending.
+The original test set remained unchanged throughout the augmentation experiments. However, because test performance was examined during model development and selection, the final reported test results are retrospective and should not be interpreted as an independent estimate of generalization performance.
 
-The final model selected for deployment, SarcasmLens V2, was trained using only the 640 original training examples. ChatGPT baseline predictions were not used as training labels for this model.
+AI-generated and AI-assisted training examples are documented separately from the original dataset. Outstanding human verification, source provenance, and redistribution limitations are explicitly acknowledged.
 
-The final model selection was retrospective because test results had already been examined during development. Therefore, the reported test performance must not be interpreted as an independent estimate of generalization after model selection.
+The final deployed SarcasmLens application uses a locally trained Hybrid Logistic Regression model. It does not require an external large language model, a paid generative AI API, or a GPU during inference.
 
-V4 adds 48 AI-assisted bilingual adaptations of SARC source candidates to V3 (976 rows); source permissions and human label verification remain unresolved. V5 independently adds 90 proposed sarcastic pairs to V1 (730 rows): 30 user-provided bilingual replies and 60 AI-adapted replies, with user-reported source provenance not independently verified. These examples include everyday-domain conversations. Neither V4 nor V5 was used in the deployed model. The original test set remained unchanged. Additional counts across variants are not additive because V4 includes V3.
+## Responsibility
 
-ChatGPT also assisted with authoring and selecting demonstration examples, including unsuccessful sarcasm stress tests. Local Qwen2.5-7B-Instruct was evaluated as an experimental classifier and fusion component; it is not used in the deployed application. AI-assisted code and documentation were used throughout; the student must review and take responsibility for the final submission.
+I take responsibility for the submitted project, including its implementation, experimental evaluation, model selection, documentation, and interpretation of results.
 
-## 4. AI use in the application
-
-SarcasmLens V2 uses a class-weighted Logistic Regression classifier with lexical, contextual and linguistic features. Live predictions are computed locally on the application server without calling ChatGPT or another generative AI service.
-
-The fine-tuned mBERT fusion model and synthetic augmentation models are experimental alternatives, not the selected deployment model.
-
-The application does not require a GPU, an external generative AI service or a paid inference API.
-
-## 5. Supporting records
-
-- `baselines/llm/zero_shot_prompt.txt`
-- `baselines/llm/experiment_config.json`
-- `baselines/llm/batch_manifest.csv`
-- `results/llm/`
-- `data/augmentation/processed/augmentation_provenance.csv`
-- `results/augmentation/`
-- `results/qualitative/private/manual_error_review_ai_assisted.csv`
-- `results/final_selection/selection_decision.json`
-- `docs/DATASET_CARD.md`
-- `docs/MODEL_CARD.md`
+Generative AI outputs were used as assistance and were subject to execution, testing, review, and correction where applicable. Outstanding verification requirements and limitations are documented to support transparency, reproducibility, and responsible interpretation of the project results.
