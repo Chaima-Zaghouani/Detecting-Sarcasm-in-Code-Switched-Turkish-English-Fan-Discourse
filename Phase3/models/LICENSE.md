@@ -26,8 +26,8 @@ No additional model redistribution license is granted by
 this notice. Applicable training-data rights and third-party
 restrictions remain in effect.
 
-The MIT software license does not automatically extend to
-the trained model artifact.
+The [MIT software license](../../LICENSE) does not automatically
+extend to the trained model artifact.
 
 ## Documentation
 
