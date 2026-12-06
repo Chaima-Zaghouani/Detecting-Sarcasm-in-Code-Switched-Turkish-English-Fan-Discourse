@@ -145,4 +145,39 @@ python -u src/benchmark_hosted_app.py
 
 Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3).
 
-Restricted inputs and row-level outputs are excluded from the new public staging; authorized access is required for full reproduction.
+The processed augmentation datasets V2-V5 and their provenance records are included in the public repository. Other restricted research inputs and private evaluation outputs require authorized access for full reproduction.
+
+## Published Augmentation Data Access
+
+The final processed augmentation datasets are available
+directly in the GitHub repository under `data/augmentation/`.
+
+After cloning the repository, the following training files
+are available without regenerating the additional examples:
+
+- `data/augmentation/processed/train_v2.csv`
+- `data/augmentation/processed/train_v3.csv`
+- `data/augmentation/v4/processed/train_v4.csv`
+- `data/augmentation/v5/processed/train_v5.csv`
+
+The corresponding synthetic examples, accepted adaptations
+and provenance records are also included.
+
+See the [Augmentation Dataset README](../data/augmentation/README.md)
+for the complete file structure, class distributions,
+source descriptions and validation limitations.
+
+The final processed files preserve the training data used
+in the reported augmentation experiments.
+
+The original training and historical test files, individual
+annotations and other restricted research inputs must be
+obtained through the authorized research data package
+where they are not publicly available.
+
+Publishing the processed augmentation datasets improves
+reproducibility but does not constitute an independent
+clean-room reproduction of all experiments.
+
+The deployed application does not require these augmentation
+datasets at runtime.

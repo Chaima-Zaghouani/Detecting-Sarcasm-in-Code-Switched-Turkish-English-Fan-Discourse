@@ -31,7 +31,7 @@ The original dataset contains 800 Turkish–English conversation pairs, includin
 
 The existing project dataset license identifies project-created annotations and metadata as CC BY 4.0, subject to the rights of their contributors. This does not relicense original social-media comments or override platform terms, privacy obligations or third-party rights. Consult the repository's `Dataset/LICENSE.md` and verify source-level permissions before release. Restricted data should be shared with the instructor only through an authorized channel.
 
-Additional sources explored during augmentation research include [CodeSwitch-Reddit](https://github.com/ellarabi/CodeSwitch-Reddit), [Turkish–English code-switching corpus](https://github.com/zeynepyirmibes/code-switching-tr-en) and [SARC](https://www.kaggle.com/datasets/danofer/sarcasm). These are acknowledged as explored resources, not as verified additions to the final training dataset. Their individual licenses and access conditions must be checked before redistribution.
+Additional sources explored during augmentation research include [CodeSwitch-Reddit](https://github.com/ellarabi/CodeSwitch-Reddit), [Turkish–English code-switching corpus](https://github.com/zeynepyirmibes/code-switching-tr-en) and [SARC](https://www.kaggle.com/datasets/danofer/sarcasm). These resources were explored during augmentation research. SARC contributed 48 AI-assisted adaptations to the experimental V4 dataset. None of these additional augmentation sources contributed samples to the selected deployment model. Source-specific licenses and redistribution conditions must be respected.
 
 The 288 AI-generated augmentation examples are documented separately and were not used to train the selected deployment model.
 
@@ -97,3 +97,32 @@ The application is already publicly hosted. The following permission checks rema
 - [Model card](MODEL_CARD.md)
 - [AI usage statement](AI_STATEMENT.md)
 - [Project README](../README.md)
+
+## Augmentation Dataset Attribution
+
+The published augmentation datasets include the following
+distinct categories of additional training material:
+
+- V2: 194 AI-generated sarcastic examples.
+- V3: 194 AI-generated sarcastic and 94 ambiguous examples.
+- V4: V3 plus 48 AI-assisted adaptations derived from SARC.
+- V5: 30 user-provided bilingual replies and 60 AI-assisted
+  bilingual adaptations.
+
+SARC source:
+
+https://www.kaggle.com/datasets/danofer/sarcasm
+
+ChatGPT assisted with synthetic example generation,
+bilingual adaptation, structural screening and documentation.
+
+The additional examples are not presented as independently
+verified, naturally occurring social-media conversations.
+
+Source attribution and provenance records are provided in
+the [augmentation directory](../data/augmentation/README.md).
+
+Original third-party content and derived adaptations remain
+subject to applicable source licenses, platform terms and
+content-owner rights. Publication does not transfer
+ownership of underlying third-party material.

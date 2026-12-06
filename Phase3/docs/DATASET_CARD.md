@@ -380,4 +380,39 @@ For additional licensing information, see [Dataset License](../../Dataset/LICENS
 
 **Selected deployment training dataset:** V1 — 640 original training samples, without additional Phase 3 synthetic augmentation.
 
-**Release status:** Prepared for academic submission. Independent human verification of AI-assisted analyses, complete row-level provenance verification, and redistribution permissions remain outstanding.
+**Release status:** Prepared for academic submission. The processed augmentation datasets V2-V5 and their provenance records are publicly available in the repository. Independent human verification of AI-assisted analyses and complete row-level provenance verification remain outstanding. Permission for the original dataset was reported by the project author; additional source-specific redistribution rights require confirmation.
+
+## Published Augmentation Datasets
+
+The additional Phase 3 training datasets (V2-V5) and
+their provenance records are available in the repository.
+
+| Dataset | Training samples | Additional samples | Source |
+|---|---:|---:|---|
+| V1 | 640 | 0 | Original training dataset |
+| V2 | 834 | 194 | AI-generated sarcastic examples |
+| V3 | 928 | 288 | AI-generated sarcastic and ambiguous examples |
+| V4 | 976 | 336 | Synthetic examples and SARC-based adaptations |
+| V5 | 730 | 90 | User-provided and AI-adapted examples |
+
+Available resources:
+
+- [Augmentation documentation](../data/augmentation/README.md)
+- [V2 training dataset](../data/augmentation/processed/train_v2.csv)
+- [V3 training dataset](../data/augmentation/processed/train_v3.csv)
+- [V4 training dataset](../data/augmentation/v4/processed/train_v4.csv)
+- [V5 training dataset](../data/augmentation/v5/processed/train_v5.csv)
+
+All five datasets were checked for expected sample counts,
+class distributions, consistent schemas and duplicate IDs.
+All checks passed.
+
+The additional examples have not undergone independent
+five-annotator validation. Their labels remain experimental.
+
+The original historical test set of 160 samples is unchanged.
+The selected deployment model uses only the original 640
+training samples without additional Phase 3 augmentation.
+
+Raw external datasets, rejected candidates and intermediate
+verification materials are excluded from public distribution.
