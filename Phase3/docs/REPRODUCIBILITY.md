@@ -109,6 +109,30 @@ Benchmark protocol: one CPU thread, 100 original training inputs, ten warmups, t
 
 Check `results/competition/`, `results/annotations/`, `results/baselines/`, `results/llm/`, `results/fusion_fixed_epochs/`, `results/final_fusion_benchmark/`, `results/final_fusion_evaluation/` and `results/final_selection/`. Verify the V2 artifact checksum against `results/final_selection/selection_decision.json`, and retain the metadata. Expected deployment audit: 160/160 prediction parity and six of six input checks passed. Run the lightweight app using [User Guide](USER_GUIDE.md). Hosted performance was measured; external user testing remains pending.
 
+### Launch the selected deployment model
+
+From `Phase3/`, using Windows PowerShell and Python 3.12:
+
+```powershell
+py -3.12 -m venv .venv_deploy
+.\.venv_deploy\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv_deploy\Scripts\python.exe -m streamlit run app.py --server.port 8501
+```
+
+Once Streamlit has started successfully, open `http://localhost:8501`
+in your browser. Keep the terminal running while using the application.
+The localhost address is only accessible on the computer running Streamlit.
+If the local server is stopped, the address will not work.
+
+No model retraining, GPU or paid API is required for inference
+when the authorized V2 model artifact and metadata are available.
+
+For access without local installation, use the
+[public SarcasmLens application](https://sarcasmlens.streamlit.app/).
+
+See the [User Guide](USER_GUIDE.md) for additional platform-specific
+instructions and troubleshooting.
+
 ## Reproduction limitations
 
 Commands reflect the recorded project workflow; not every script and prerequisite was independently inspected for this guide, and a complete clean-room run has not been performed. Inspect script configurations and missing-file errors before execution. Back up existing results and artifacts before rerunning training or batch preparation. Exact manual LLM outputs, source provenance, redistribution permissions and human verification must be preserved or resolved separately. See [AI Statement](AI_STATEMENT.md) for AI assistance and synthetic data disclosure.
