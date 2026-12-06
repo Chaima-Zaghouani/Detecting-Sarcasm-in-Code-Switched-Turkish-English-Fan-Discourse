@@ -6,18 +6,37 @@
 
 SarcasmLens is a research prototype that classifies Turkish–English replies as non-sarcastic, ambiguous or sarcastic using an optional parent comment. The selected model is SarcasmLens V2, a lightweight hybrid Logistic Regression classifier. No GPU, API key or paid inference service is needed.
 
-## Run locally
+## Option 1 — Use the public application
 
-Use Python 3.12 and an authorized copy of the repository. From its root in Windows PowerShell:
+Open [SarcasmLens](https://sarcasmlens.streamlit.app/). No installation is required. If the application is asleep, use the wake-up control and wait for loading.
+
+## Option 2 — Run locally
+
+Requirements: Git, Python 3.12 and an authorized copy of the repository. From the repository root in Windows PowerShell:
 
 ```powershell
 cd Phase3
 py -3.12 -m venv .venv_deploy
 .\.venv_deploy\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv_deploy\Scripts\python.exe -m streamlit run app.py
+.\.venv_deploy\Scripts\python.exe -m streamlit run app.py --server.port 8501
 ```
 
-On Linux/macOS, use `python3.12 -m venv .venv_deploy` and `.venv_deploy/bin/python` instead. Open http://localhost:8501 (or the address printed by Streamlit). If the port is occupied, append `--server.port 8502` to the launch command. Required files include `app.py`, `src/inference.py`, `src/sarcasm_features.py`, `src/app_utils.py`, `models/sarcasmlens_v2.joblib`, `models/sarcasmlens_v2_metadata.json`, `assets/style.css`, `.streamlit/config.toml` and `requirements.txt`. Use only trusted joblib artifacts. Public hosting URL: [https://sarcasmlens.streamlit.app](https://sarcasmlens.streamlit.app). If the app is asleep, use the wake-up control and wait for loading.
+On Linux/macOS:
+
+```bash
+cd Phase3
+python3.12 -m venv .venv_deploy
+./.venv_deploy/bin/python -m pip install -r requirements.txt
+./.venv_deploy/bin/python -m streamlit run app.py --server.port 8501
+```
+
+Once Streamlit has started successfully, open `http://localhost:8501` in your browser. Keep the terminal running while using the application. The localhost address refers to the computer running Streamlit and will not work when the local server is stopped.
+
+If port 8501 is occupied, replace `--server.port 8501` with `--server.port 8502` and open `http://localhost:8502` instead.
+
+Required files include `app.py`, `src/inference.py`, `src/sarcasm_features.py`, `src/app_utils.py`, `models/sarcasmlens_v2.joblib`, `models/sarcasmlens_v2_metadata.json`, `assets/style.css`, `.streamlit/config.toml` and `requirements.txt`. Use only trusted joblib artifacts; loading untrusted artifacts is unsafe. Package versions are pinned in `requirements.txt`. No model retraining is required when the required artifacts are available.
+
+For immediate access without local installation, use the [public SarcasmLens application](https://sarcasmlens.streamlit.app/).
 
 ## Using the detector
 
@@ -48,10 +67,16 @@ Dataset describes the original corpus and synthetic augmentation. Evaluation sum
 
 - Empty reply: enter a nonempty reply; context alone is insufficient.
 - Missing model: obtain the authorized V2 artifact and metadata; do not substitute V1 or V3.
-- Import or version error: use the dedicated deployment environment and pinned requirements; run `python -m pip check` with that environment's interpreter.
-- Port conflict: use the alternate port above.
+- Import or version error: use the dedicated deployment environment and pinned requirements. In Windows PowerShell, run `.\.venv_deploy\Scripts\python.exe -m pip check` from Phase3. On Linux/macOS, run `./.venv_deploy/bin/python -m pip check`. Ensure the repository is up to date, stop the old Streamlit server with Ctrl+C in its terminal, and restart using the launch command above.
+- Localhost connection refused: start Streamlit, wait for its local URL, and keep the terminal running. Use the URL printed by the active server.
+- Port conflict: stop your previous Streamlit instance or use the alternate port above.
+- Public application asleep: use the wake-up control and wait for loading.
 - Unexpected prediction: review the context and limitations; do not treat a high probability as proof of intent.
 
 ## Responsible use
 
-Do not submit identifying, confidential or sensitive text. The application is not designed for consequential moderation or judgments about individuals. Original test accuracy was 81.25% and macro-F1 was 52.27% after retrospective model selection. Only two sarcastic test examples were available; ambiguous recall was 11.54%. Independent generalization remains unverified. Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See `results/hosted_benchmark/` (relative to Phase3). See [Model Card](MODEL_CARD.md), [Dataset Card](DATASET_CARD.md) and [AI Statement](AI_STATEMENT.md).
+Do not submit identifying, confidential or sensitive text. The application is not designed for consequential moderation or judgments about individuals. Original test accuracy was 81.25% and macro-F1 was 52.27% after retrospective model selection. Only two sarcastic test examples were available; ambiguous recall was 11.54%. Independent generalization remains unverified.
+
+Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups, five repetitions for each of four selected examples (20 timed requests). Server inference mean 13.87 ms, median 12.44 ms, p95 19.08 ms; browser click-to-metric-read mean 285.51 ms, median 253.01 ms, p95 362.42 ms. Browser timing includes automation, network and UI update, not full rendering or cold start. All 20 predictions matched the expected deployed outputs; this is a consistency check, not independent accuracy. See [hosted benchmark results](../results/hosted_benchmark/).
+
+See [Model Card](MODEL_CARD.md), [Dataset Card](DATASET_CARD.md) and [AI Statement](AI_STATEMENT.md).
