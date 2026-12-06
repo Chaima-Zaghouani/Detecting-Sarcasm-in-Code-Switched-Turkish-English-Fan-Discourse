@@ -267,7 +267,19 @@ Phase3/         # Application, research scripts, results and documentation
 
 Dataset development, five-annotator labeling, agreement analysis, majority-vote labels, baseline reproduction, model training, evaluation and local application testing are complete. Public hosting and hosted latency measurement are complete. External user testing and release permission review remain pending.
 
+## Original competition splits
+
+The original competition files are now tracked in the public repository:
+
+- [train.csv](Phase3/data/train.csv) — 640 labeled training examples.
+- [test.csv](Phase3/data/test.csv) — 160 historical test inputs.
+- [solution.csv](Phase3/data/solution.csv) — 160 ground-truth labels and competition split information.
+
+Public availability does not establish source-level redistribution rights. The existing dataset license applies only to eligible project-created annotations and metadata; unresolved third-party rights remain subject to review.
+
 ## License
+
+Original project software is offered under the [MIT License](LICENSE), limited to material the author has authority to license. The trained model has a separate [licensing notice](Phase3/models/LICENSE.md); no additional redistribution license is granted for the model.
 
 Project-created annotations and metadata are licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0) License**.
 

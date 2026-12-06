@@ -171,6 +171,16 @@ Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups
 
 The processed augmentation datasets V2-V5 and their provenance records are included in the public repository. Other restricted research inputs and private evaluation outputs require authorized access for full reproduction.
 
+## Original competition splits
+
+The original competition files are now tracked in the public repository:
+
+- [train.csv](../data/train.csv) — 640 labeled training examples.
+- [test.csv](../data/test.csv) — 160 historical test inputs.
+- [solution.csv](../data/solution.csv) — 160 ground-truth labels and competition split information.
+
+Public availability does not establish source-level redistribution rights. The existing dataset license applies only to eligible project-created annotations and metadata; unresolved third-party rights remain subject to review.
+
 ## Published Augmentation Data Access
 
 The final processed augmentation datasets are available
@@ -194,10 +204,7 @@ source descriptions and validation limitations.
 The final processed files preserve the training data used
 in the reported augmentation experiments.
 
-The original training and historical test files, individual
-annotations and other restricted research inputs must be
-obtained through the authorized research data package
-where they are not publicly available.
+The original training and historical test files and solution labels are now publicly tracked. Individual annotations are available in the repository under `Dataset/labeled_data/` (relative to the repository root); scripts expecting `data/annotations/` may require local copies. Other restricted research inputs must be obtained through the authorized research data package where they are not publicly available. See the [software license](../../LICENSE) and [model licensing notice](../models/LICENSE.md) for their distinct scopes.
 
 Publishing the processed augmentation datasets improves
 reproducibility but does not constitute an independent

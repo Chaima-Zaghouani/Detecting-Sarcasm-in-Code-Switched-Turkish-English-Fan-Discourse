@@ -219,7 +219,7 @@ Phase3/
   src/                       Training, evaluation and inference
   competition/               Participant reproduction scripts
   baselines/                  ML and manual LLM baseline workflows
-  data/                       Dataset and augmentation workflows (restricted inputs)
+  data/                       Original competition splits and augmentation workflows
   models/                     Model artifacts (release subject to permission)
   results/                    Aggregate experimental results
   docs/                       Project documentation
@@ -264,9 +264,19 @@ Hosted benchmark (December 6, 2026): Chromium automation, three excluded warmups
 
 This is a solo ARI 510 project by Chaima Zaghouani. Credit is due to the five annotators, competition participants Jayden Farrell, Abdulhakim YM Abayu and Belhassen Khefacha, the original content creators, and the developers of the open-source libraries and pretrained models used. ChatGPT assisted with code, synthetic augmentation, qualitative analysis and documentation; see the [AI usage statement](docs/AI_STATEMENT.md).
 
-Project-created annotations and metadata are described under CC BY 4.0 in the existing dataset license; this does not relicense third-party Reddit or YouTube text. Code licensing and model redistribution permissions require confirmation before public release. Do not publish raw restricted data, individual annotations, participant submissions, private predictions or unreviewed model artifacts. TF-IDF vocabularies can retain fragments of training text. A separate minimal deployment repository is recommended after permission review. Existing tracked files and Git history must also be reviewed; `.gitignore` alone does not remove them.
+Project-created annotations and metadata are described under CC BY 4.0 in the existing dataset license; this does not relicense third-party Reddit or YouTube text. Original project software is offered under the [MIT License](../LICENSE), within its stated scope. The [model licensing notice](models/LICENSE.md) grants no additional model redistribution license; model and third-party release permissions remain subject to review. Do not publish raw restricted data, individual annotations, participant submissions, private predictions or unreviewed model artifacts. TF-IDF vocabularies can retain fragments of training text. A separate minimal deployment repository is recommended after permission review. Existing tracked files and Git history must also be reviewed; `.gitignore` alone does not remove them.
 
 Repository: https://github.com/Chaima-Zaghouani/Detecting-Sarcasm-in-Code-Switched-Turkish-English-Fan-Discourse
+
+## Original competition splits
+
+The original competition files are now tracked in the public repository:
+
+- [train.csv](data/train.csv) — 640 labeled training examples.
+- [test.csv](data/test.csv) — 160 historical test inputs.
+- [solution.csv](data/solution.csv) — 160 ground-truth labels and competition split information.
+
+Public availability does not establish source-level redistribution rights. The existing dataset license applies only to eligible project-created annotations and metadata; unresolved third-party rights remain subject to review.
 
 ## Augmentation Dataset Access
 

@@ -380,7 +380,17 @@ For additional licensing information, see [Dataset License](../../Dataset/LICENS
 
 **Selected deployment training dataset:** V1 — 640 original training samples, without additional Phase 3 synthetic augmentation.
 
-**Release status:** Prepared for academic submission. The processed augmentation datasets V2-V5 and their provenance records are publicly available in the repository. Independent human verification of AI-assisted analyses and complete row-level provenance verification remain outstanding. Permission for the original dataset was reported by the project author; additional source-specific redistribution rights require confirmation.
+**Release status:** Prepared for academic submission. The original competition training inputs and labels, historical test inputs and solution labels, and processed augmentation datasets V2-V5 with provenance records are publicly available in the repository. Independent human verification of AI-assisted analyses and complete row-level provenance verification remain outstanding. Permission for the original dataset was reported by the project author; additional source-specific redistribution rights require confirmation.
+
+## Original competition splits
+
+The original competition files are now tracked in the public repository:
+
+- [train.csv](../data/train.csv) — 640 labeled training examples.
+- [test.csv](../data/test.csv) — 160 historical test inputs.
+- [solution.csv](../data/solution.csv) — 160 ground-truth labels and competition split information.
+
+Public availability does not establish source-level redistribution rights. The existing dataset license applies only to eligible project-created annotations and metadata; unresolved third-party rights remain subject to review.
 
 ## Published Augmentation Datasets
 

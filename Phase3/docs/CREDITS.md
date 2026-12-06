@@ -80,7 +80,7 @@ OpenAI ChatGPT was used for development assistance, zero-shot baseline experimen
 
 ## 7. Project licensing and release status
 
-A license for original project software has not been confirmed. This document provides attribution and does not itself grant a software license. Any future software license must cover only material the project author has authority to license.
+Original project software is offered under the [MIT License](../../LICENSE), limited to material the author has authority to license. Datasets, participant-owned code and third-party software are outside that grant. The selected model has a separate [licensing notice](../models/LICENSE.md), which grants no additional redistribution license. The original competition splits are now publicly tracked; publication does not establish third-party redistribution permission.
 
 The application is already publicly hosted. The following permission checks remain outstanding and should be resolved before further publication:
 

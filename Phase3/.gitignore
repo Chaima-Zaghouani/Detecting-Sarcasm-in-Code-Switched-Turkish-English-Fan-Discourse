@@ -118,9 +118,10 @@ __pycache__/
 # Exclude all intermediate trained models
 /models/*
 
-# Retain only the selected deployment model
+# Retain only the selected deployment model and licensing notice
 !/models/sarcasmlens_v2.joblib
 !/models/sarcasmlens_v2_metadata.json
+!/models/LICENSE.md
 
 # Additional model checkpoints
 *.safetensors

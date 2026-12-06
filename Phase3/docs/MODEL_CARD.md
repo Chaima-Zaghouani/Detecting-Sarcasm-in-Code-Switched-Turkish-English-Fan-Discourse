@@ -92,7 +92,7 @@ Examples were selected after inspecting predictions, not sampled independently. 
 
 ## 10. Credits, licensing and privacy
 
-Credit Jayden Farrell for the reproduced competition reply-only baseline and the other competition participants for their evaluated approaches. The final hybrid model extends the lexical baseline with contextual and linguistic features. See the project dataset license and credits documentation. Original Reddit and YouTube text is not automatically relicensed by the project. Confirm redistribution permissions for data and trained artifacts before public release. Do not enter personal or sensitive information into the public application.
+Credit Jayden Farrell for the reproduced competition reply-only baseline and the other competition participants for their evaluated approaches. The final hybrid model extends the lexical baseline with contextual and linguistic features. See the [dataset license](../../Dataset/LICENSE.md) and [credits documentation](CREDITS.md). Original project software is offered under the [MIT License](../../LICENSE) within its stated scope. The [model licensing notice](../models/LICENSE.md) grants no additional model redistribution license. The original [training split](../data/train.csv), [test inputs](../data/test.csv) and [solution labels](../data/solution.csv) are publicly tracked. Original Reddit and YouTube text is not automatically relicensed by the project. Confirm redistribution permissions for data and trained artifacts before public release. Do not enter personal or sensitive information into the public application.
 
 ## 11. Status
 
