@@ -36,10 +36,16 @@ git clone https://github.com/Chaima-Zaghouani/Detecting-Sarcasm-in-Code-Switched
 cd Detecting-Sarcasm-in-Code-Switched-Turkish-English-Fan-Discourse/Phase3
 py -3.12 -m venv .venv_deploy
 .\.venv_deploy\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv_deploy\Scripts\python.exe -m streamlit run app.py
+.\.venv_deploy\Scripts\python.exe -m streamlit run app.py --server.port 8501
 ```
 
-Open http://localhost:8501 in your browser. Package versions are pinned in `Phase3/requirements.txt`. No model retraining is needed for inference when the required artifacts are available.
+Once Streamlit has started successfully, open `http://localhost:8501` in your browser. Keep the terminal running while using the application.
+
+The localhost address is only accessible on the computer running Streamlit. If the local server is stopped, the address will not work.
+
+Package versions are pinned in `Phase3/requirements.txt`. No model retraining is needed for inference when the required artifacts are available.
+
+For immediate access without installation, use the [public SarcasmLens application](https://sarcasmlens.streamlit.app/).
 
 Existing raw data and annotation records require redistribution review; their presence in Git does not establish permission to publish them. The annotation interface link below is historical and its current availability has not been verified.
 
